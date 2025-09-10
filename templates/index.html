@@ -1,0 +1,277 @@
+{% extends "base.html" %}
+{% block title %}Welcome - Class 10 Physics AI Tutor{% endblock %}
+
+{% block content %}
+<div class="container-fluid">
+    <!-- Hero Section -->
+    <div class="row min-vh-100 align-items-center">
+        <div class="col-lg-6">
+            <div class="hero-content">
+                <div class="hero-badge mb-3">
+                    <span class="badge bg-primary px-3 py-2 rounded-pill">
+                        <i class="fas fa-atom me-2"></i>Class 10 Physics AI Tutor
+                    </span>
+                </div>
+                
+                <h1 class="display-4 fw-bold text-primary mb-4">
+                    Master Physics with 
+                    <span class="text-gradient">AI-Powered</span> 
+                    Learning
+                </h1>
+                
+                <p class="lead text-muted mb-4">
+                    Experience personalized physics education designed specifically for Class 10 CBSE students. 
+                    Get AI-generated quizzes, doubt solving, and study plans tailored to your learning pace.
+                </p>
+                
+                <div class="hero-features mb-5">
+                    <div class="row g-3">
+                        <div class="col-md-3">
+                            <div class="feature-item d-flex align-items-center">
+                                <div class="feature-icon me-3">
+                                    <i class="fas fa-brain text-primary"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Smart Quizzes</h6>
+                                    <small class="text-muted">Adaptive difficulty based on performance</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="feature-item d-flex align-items-center">
+                                <div class="feature-icon me-3">
+                                    <i class="fas fa-robot text-success"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">AI Doubt Solver</h6>
+                                    <small class="text-muted">Get instant explanations</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="feature-item d-flex align-items-center">
+                                <div class="feature-icon me-3">
+                                    <i class="fas fa-calendar-alt text-info"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Study Plans</h6>
+                                    <small class="text-muted">Personalized learning schedules</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="feature-item d-flex align-items-center">
+                                <div class="feature-icon me-3">
+                                    <i class="fas fa-chart-line text-warning"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Progress Tracking</h6>
+                                    <small class="text-muted">Monitor your improvement</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-actions">
+                    <div class="d-flex flex-column flex-sm-row gap-3">
+                        <a href="{{ url_for('register') }}" class="btn btn-primary btn-lg px-4">
+                            <i class="fas fa-user-plus me-2"></i>Create Account
+                        </a>
+                        <a href="{{ url_for('login') }}" class="btn btn-outline-primary btn-lg px-4">
+                            <i class="fas fa-sign-in-alt me-2"></i>Sign In
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-6">
+            <div class="hero-visual text-center">
+                <div class="physics-animation">
+                    <div class="atom-container">
+                        <div class="nucleus"></div>
+                        <div class="electron-orbit orbit-1">
+                            <div class="electron"></div>
+                        </div>
+                        <div class="electron-orbit orbit-2">
+                            <div class="electron"></div>
+                        </div>
+                        <div class="electron-orbit orbit-3">
+                            <div class="electron"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stats-cards mt-5">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="stat-card text-center p-3">
+                                <h3 class="text-primary mb-1">10+</h3>
+                                <small class="text-muted">Physics Topics</small>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-card text-center p-3">
+                                <h3 class="text-success mb-1">24/7</h3>
+                                <small class="text-muted">AI Support</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.text-gradient {
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.feature-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(102, 126, 234, 0.1);
+    border-radius: 50%;
+}
+
+.physics-animation {
+    position: relative;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.atom-container {
+    position: relative;
+    width: 400px;
+    height: 400px;
+}
+
+.nucleus {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 30px;
+    height: 30px;
+    background: linear-gradient(45deg, #ff6b6b, #feca57);
+    border-radius: 50%;
+    box-shadow: 0 0 30px rgba(255, 107, 107, 0.5);
+}
+
+.electron-orbit {
+    position: absolute;
+    border: 3px solid rgba(102, 126, 234, 0.3);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.orbit-1 {
+    width: 100px;
+    height: 100px;
+    animation: rotate 2s linear infinite;
+}
+
+.orbit-2 {
+    width: 180px;
+    height: 180px;
+    animation: rotate 3s linear infinite reverse;
+}
+
+.orbit-3 {
+    width: 260px;
+    height: 260px;
+    animation: rotate 4s linear infinite;
+}
+
+.electron {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: #667eea;
+    border-radius: 50%;
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 0 15px rgba(102, 126, 234, 0.7);
+}
+
+.container-fluid {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+@keyframes rotate {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        text-align: center;
+        margin-bottom: 3rem;
+    }
+    
+    .physics-animation {
+        height: 300px;
+    }
+    
+    .atom-container {
+        width: 250px;
+        height: 250px;
+    }
+
+    .orbit-1 { width: 80px; height: 80px; }
+    .orbit-2 { width: 150px; height: 150px; }
+    .orbit-3 { width: 220px; height: 220px; }
+}
+
+@media (max-width: 576px) {
+    .physics-animation {
+        height: 200px;
+    }
+    
+    .atom-container {
+        width: 180px;
+        height: 180px;
+    }
+
+    .orbit-1 { width: 60px; height: 60px; }
+    .orbit-2 { width: 100px; height: 100px; }
+    .orbit-3 { width: 140px; height: 140px; }
+    
+    .nucleus {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .electron {
+        width: 8px;
+        height: 8px;
+        top: -4px;
+    }
+}
+</style>
+{% endblock %}

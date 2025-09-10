@@ -1,0 +1,504 @@
+{% extends "base.html" %}
+{% block title %}Active Quiz - Class 10 Physics AI Tutor{% endblock %}
+
+{% block content %}
+<div class="container-fluid">
+    <div class="row">
+        <!-- Main Quiz Content -->
+        <div class="col-md-9 py-4">
+            <!-- Question Display -->
+            <div class="card shadow-sm mb-4">
+                <div class="card-body">
+                    <!-- Quiz Header -->
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <div>
+                            <h4 class="mb-1">{{ chapter }}</h4>
+                            <div class="badge bg-primary">{{ level|title }} Level</div>
+                        </div>
+                        <div class="quiz-timer">
+                            <i class="fas fa-clock me-2"></i>
+                            <span id="timer" class="badge bg-primary px-3 py-2">00:00</span>
+                        </div>
+                    </div>
+
+                    <!-- Question Text -->
+                    <div class="question-container mb-4 p-4 bg-light rounded-lg border-start border-5 border-primary">
+                        <h4 id="questionText" class="fw-bold mb-0">
+                            Loading question...
+                        </h4>
+                    </div>
+
+                    <!-- Options -->
+                    <div id="optionsContainer" class="options-grid">
+                        <!-- Options will be loaded here -->
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="quiz-navigation mt-4 d-flex justify-content-between align-items-center">
+                        <button id="prevBtn" class="btn btn-outline-primary" style="display: none;">
+                            <i class="fas fa-arrow-left me-2"></i>Previous
+                        </button>
+                        <div>
+                            <button id="skipBtn" class="btn btn-warning">
+                                <i class="fas fa-forward me-2"></i>Skip Question
+                            </button>
+                            <button id="nextBtn" class="btn btn-primary ms-2">
+                                Next<i class="fas fa-arrow-right ms-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Sidebar -->
+        <div class="col-md-3 py-4">
+            <div class="card shadow-sm mb-4 sticky-top" style="top: 1rem;">
+                <div class="card-header bg-primary text-white py-3">
+                    <h5 class="mb-0">
+                        <i class="fas fa-tasks me-2"></i>Question Status
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <!-- Progress Summary -->
+                    <div class="text-center mb-4">
+                        <div class="progress mb-3" style="height: 10px;">
+                            <div id="progressBar" class="progress-bar" role="progressbar" style="width: 0%"></div>
+                        </div>
+                        <div class="row text-center">
+                            <div class="col">
+                                <div class="h4 mb-0" id="attemptedCount">0</div>
+                                <small class="text-muted">Attempted</small>
+                            </div>
+                            <div class="col">
+                                <div class="h4 mb-0" id="remainingCount">0</div>
+                                <small class="text-muted">Remaining</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Status Legend -->
+                    <div class="status-legend mb-3">
+                        <div class="d-flex align-items-center mb-2">
+                            <div class="status-dot bg-success me-2"></div>
+                            <small>Attempted</small>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <div class="status-dot bg-danger me-2"></div>
+                            <small>Not Attempted</small>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <div class="status-dot bg-secondary me-2"></div>
+                            <small>Skipped</small>
+                        </div>
+                    </div>
+
+                    <!-- Question Grid -->
+                    <div id="questionGrid" class="question-grid mb-4">
+                        <!-- Question dots will be generated here -->
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button id="submitBtn" class="btn btn-success w-100">
+                        <i class="fas fa-check-circle me-2"></i>Submit Quiz
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Results Modal -->
+<div class="modal fade" id="resultsModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-gradient text-white" style="background: linear-gradient(135deg, #28a745, #20c997);">
+                <h5 class="modal-title">
+                    <i class="fas fa-trophy me-2"></i>Quiz Results
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <!-- Score Circle -->
+                <div class="text-center mb-4">
+                    <div class="score-circle mx-auto">
+                        <div class="score-text">
+                            <span id="finalScore">0</span>%
+                        </div>
+                    </div>
+                    <h4 id="scoreMessage" class="mt-3">Great Job!</h4>
+                </div>
+
+                <!-- Stats -->
+                <div class="row text-center mb-4">
+                    <div class="col-md-4">
+                        <div class="stat-box">
+                            <div class="h3 text-success mb-1" id="correctCount">0</div>
+                            <small class="text-muted">Correct</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="stat-box">
+                            <div class="h3 text-danger mb-1" id="wrongCount">0</div>
+                            <small class="text-muted">Wrong</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="stat-box">
+                            <div class="h3 text-primary mb-1" id="timeSpent">0:00</div>
+                            <small class="text-muted">Time Taken</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Question Review -->
+                <div id="questionReview">
+                    <!-- Review content will be added here -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="{{ url_for('quiz') }}" class="btn btn-primary">
+                    <i class="fas fa-redo me-2"></i>Take Another Quiz
+                </a>
+                <a href="{{ url_for('dashboard') }}" class="btn btn-success">
+                    <i class="fas fa-chart-line me-2"></i>View Dashboard
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+/* Status Indicators */
+.status-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.question-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.question-dot {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.question-dot:hover {
+    transform: scale(1.1);
+}
+
+.question-dot.current {
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 2px var(--bs-primary);
+}
+
+/* Options Grid */
+.options-grid .option-item {
+    background: #f8f9fa;
+    border: 2px solid #dee2e6;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.options-grid .option-item:hover {
+    background: #e9ecef;
+    transform: translateX(5px);
+}
+
+.options-grid .option-item.selected {
+    background: #cfe2ff;
+    border-color: #0d6efd;
+}
+
+/* Score Circle */
+.score-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: conic-gradient(#28a745 0deg, #28a745 0deg, #e9ecef 0deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.score-circle::before {
+    content: '';
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background: white;
+    border-radius: 50%;
+}
+
+.score-text {
+    position: relative;
+    z-index: 1;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.stat-box {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+@media (max-width: 768px) {
+    .col-md-3 {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        background: white;
+        padding: 1rem;
+        box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+    }
+
+    .question-grid {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 5px;
+    }
+
+    .question-dot {
+        width: 30px;
+        height: 30px;
+        font-size: 0.875rem;
+    }
+}
+</style>
+
+{% block scripts %}
+<script>
+// Quiz state
+let currentQuestions = [];
+let currentQuestionIndex = 0;
+let userAnswers = [];
+let skippedQuestions = [];
+let timeLeft = 60;  // Default 60 seconds per question
+let totalTime = 0;
+let timerInterval = null;
+
+// Initialize quiz data from server
+const quizData = {{ questions|tojson|safe }};
+if (quizData) {
+    currentQuestions = quizData;
+    userAnswers = new Array(currentQuestions.length).fill(-1);
+    skippedQuestions = new Array(currentQuestions.length).fill(false);
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    initializeQuiz();
+});
+
+function initializeQuiz() {
+    // Initialize navigation
+    document.getElementById('prevBtn').addEventListener('click', () => navigateQuestion(-1));
+    document.getElementById('nextBtn').addEventListener('click', () => navigateQuestion(1));
+    document.getElementById('skipBtn').addEventListener('click', skipQuestion);
+    document.getElementById('submitBtn').addEventListener('click', submitQuiz);
+
+    // Initialize question grid
+    initializeQuestionGrid();
+    startQuiz();
+}
+
+function initializeQuestionGrid() {
+    const grid = document.getElementById('questionGrid');
+    grid.innerHTML = '';
+    
+    for (let i = 0; i < currentQuestions.length; i++) {
+        const dot = document.createElement('div');
+        dot.className = 'question-dot bg-danger';
+        dot.textContent = i + 1;
+        dot.addEventListener('click', () => jumpToQuestion(i));
+        grid.appendChild(dot);
+    }
+    
+    updateQuestionStatus();
+}
+
+function updateQuestionStatus() {
+    const dots = document.querySelectorAll('.question-dot');
+    dots.forEach((dot, index) => {
+        dot.className = 'question-dot';
+        if (index === currentQuestionIndex) {
+            dot.classList.add('current');
+        }
+        if (userAnswers[index] !== -1) {
+            dot.classList.add('bg-success');
+        } else if (skippedQuestions[index]) {
+            dot.classList.add('bg-secondary');
+        } else {
+            dot.classList.add('bg-danger');
+        }
+    });
+
+    // Update progress
+    const attempted = userAnswers.filter(a => a !== -1).length;
+    document.getElementById('attemptedCount').textContent = attempted;
+    document.getElementById('remainingCount').textContent = currentQuestions.length - attempted;
+    document.getElementById('progressBar').style.width = 
+        `${(attempted / currentQuestions.length) * 100}%`;
+}
+
+function startQuiz() {
+    startTimer();
+    displayQuestion();
+}
+
+function startTimer() {
+    if (timerInterval) clearInterval(timerInterval);
+    
+    timeLeft = 60;  // Reset timer
+    timerInterval = setInterval(() => {
+        if (timeLeft > 0) {
+            timeLeft--;
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            document.getElementById('timer').textContent = 
+                `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            
+            if (timeLeft <= 10) {
+                document.getElementById('timer').classList.add('bg-danger');
+            }
+            
+            if (timeLeft === 0) {
+                totalTime += 60;
+                if (currentQuestionIndex < currentQuestions.length - 1) {
+                    navigateQuestion(1);
+                } else {
+                    clearInterval(timerInterval);
+                    submitQuiz();
+                }
+            }
+        }
+    }, 1000);
+}
+
+function displayQuestion() {
+    const question = currentQuestions[currentQuestionIndex];
+    document.getElementById('questionText').textContent = question.question;
+    
+    const optionsContainer = document.getElementById('optionsContainer');
+    optionsContainer.innerHTML = '';
+    
+    question.options.forEach((option, index) => {
+        const optionDiv = document.createElement('div');
+        optionDiv.className = `option-item ${userAnswers[currentQuestionIndex] === index ? 'selected' : ''}`;
+        
+        optionDiv.innerHTML = `
+            <strong>${String.fromCharCode(65 + index)}.</strong> ${option}
+        `;
+        
+        optionDiv.addEventListener('click', () => selectAnswer(index));
+        optionsContainer.appendChild(optionDiv);
+    });
+    
+    updateNavigationButtons();
+    updateQuestionStatus();
+}
+
+function selectAnswer(answerIndex) {
+    userAnswers[currentQuestionIndex] = answerIndex;
+    skippedQuestions[currentQuestionIndex] = false;
+    
+    document.querySelectorAll('.option-item').forEach((option, index) => {
+        option.classList.toggle('selected', index === answerIndex);
+    });
+    
+    updateQuestionStatus();
+    updateNavigationButtons();
+}
+
+function skipQuestion() {
+    skippedQuestions[currentQuestionIndex] = true;
+    userAnswers[currentQuestionIndex] = -1;
+    updateQuestionStatus();
+    navigateQuestion(1);
+}
+
+function jumpToQuestion(index) {
+    if (index >= 0 && index < currentQuestions.length) {
+        totalTime += (60 - timeLeft);
+        currentQuestionIndex = index;
+        timeLeft = 60;
+        document.getElementById('timer').classList.remove('bg-danger');
+        displayQuestion();
+        startTimer();
+    }
+}
+
+function navigateQuestion(direction) {
+    jumpToQuestion(currentQuestionIndex + direction);
+}
+
+function updateNavigationButtons() {
+    document.getElementById('prevBtn').style.display = 
+        currentQuestionIndex > 0 ? 'inline-block' : 'none';
+        
+    document.getElementById('nextBtn').style.display = 
+        currentQuestionIndex < currentQuestions.length - 1 ? 'inline-block' : 'none';
+}
+
+async function submitQuiz() {
+    const unanswered = userAnswers.filter(a => a === -1).length;
+    if (unanswered > 0) {
+        if (!confirm(`You have ${unanswered} unanswered questions. Submit anyway?`)) {
+            return;
+        }
+    }
+    
+    clearInterval(timerInterval);
+    
+    try {
+        const response = await fetch('/submit_quiz', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ answers: userAnswers })
+        });
+        
+        const result = await response.json();
+        if (result.error) {
+            throw new Error(result.error);
+        }
+        
+        // Redirect to results page if URL provided
+        if (result.redirect) {
+            window.location.href = result.redirect;
+        } else {
+            showResults(result);
+        }
+        
+    } catch (error) {
+        console.error('Error submitting quiz:', error);
+        alert('Failed to submit quiz. Please try again.');
+    }
+}
+
+function showResults(result) {
+    if (result.redirect) {
+        window.location.href = result.redirect;
+    } else {
+        alert('Error: No redirect URL provided');
+    }
+}
+</script>
+{% endblock %}
+{% endblock %}

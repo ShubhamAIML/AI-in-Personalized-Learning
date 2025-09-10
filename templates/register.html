@@ -1,0 +1,151 @@
+{% extends "base.html" %}
+{% block title %}Create Account - Class 10 Physics AI Tutor{% endblock %}
+
+{% block content %}
+<div class="container-fluid py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white text-center p-4">
+                    <h3 class="mb-2">
+                        <i class="fas fa-user-plus me-2"></i>Create Your Account
+                    </h3>
+                    <p class="mb-0 opacity-75">Join thousands of students mastering physics with AI</p>
+                </div>
+                
+                <div class="card-body p-5">
+                    {% with messages = get_flashed_messages(with_categories=true) %}
+                        {% if messages %}
+                            {% for category, message in messages %}
+                                <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                                    {{ message|safe }}
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                                </div>
+                            {% endfor %}
+                        {% endif %}
+                    {% endwith %}
+                    
+                    <form method="POST" action="{{ url_for('register') }}" id="registerForm">
+                        <div class="mb-4">
+                            <label for="full_name" class="form-label">
+                                <i class="fas fa-user text-primary me-2"></i>Full Name *
+                            </label>
+                            <input type="text" class="form-control form-control-lg" id="full_name" 
+                                   name="full_name" required placeholder="Enter your full name">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="email" class="form-label">
+                                <i class="fas fa-envelope text-primary me-2"></i>Email Address *
+                            </label>
+                            <input type="email" class="form-control form-control-lg" id="email" 
+                                   name="email" required placeholder="your.email@example.com">
+                            <div class="form-text">This will be your login username</div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="dob" class="form-label">
+                                <i class="fas fa-calendar text-primary me-2"></i>Date of Birth *
+                            </label>
+                            <input type="date" class="form-control form-control-lg" id="dob" 
+                                   name="dob" required max="2015-12-31" min="1990-01-01">
+                            <div class="form-text">
+                                <strong>Important:</strong> Your password will be your DOB in DDMMYYYY format
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="learning_goal" class="form-label">
+                                <i class="fas fa-bullseye text-primary me-2"></i>Learning Goal
+                            </label>
+                            <select class="form-select form-select-lg" id="learning_goal" name="learning_goal">
+                                <option value="">Select your goal</option>
+                                <option value="Board Exam Excellence">🎯 Ace Board Exams</option>
+                                <option value="Concept Mastery">🧠 Master Core Concepts</option>
+                                <option value="Competitive Exam Prep">🏆 Competitive Exam Preparation</option>
+                                <option value="General Improvement">📚 General Physics Improvement</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="language" class="form-label">
+                                <i class="fas fa-language text-primary me-2"></i>Preferred Language
+                            </label>
+                            <select class="form-select form-select-lg" id="language" name="language">
+                                <option value="English">🇺🇸 English</option>
+                                <option value="Hindi">🇮🇳 हिन्दी (Hindi)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="terms" required>
+                                <label class="form-check-label" for="terms">
+                                    I agree to the <a href="#" class="text-primary">Terms of Service</a> and 
+                                    <a href="#" class="text-primary">Privacy Policy</a> *
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-rocket me-2"></i>Create My Account
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <hr class="my-4">
+                    
+                    <div class="text-center">
+                        <p class="mb-0">Already have an account?</p>
+                        <a href="{{ url_for('login') }}" class="btn btn-outline-primary">
+                            <i class="fas fa-sign-in-alt me-2"></i>Sign In Here
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Password Info Card -->
+            <div class="card mt-4 border-info">
+                <div class="card-body">
+                    <h6 class="card-title text-info">
+                        <i class="fas fa-info-circle me-2"></i>Login Information
+                    </h6>
+                    <p class="card-text small">
+                        After registration, you can login using:
+                        <br><strong>Username:</strong> Your email address
+                        <br><strong>Password:</strong> Your date of birth in DDMMYYYY format
+                        <br><em>Example: If DOB is 15th March 2005, password will be 15032005</em>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.getElementById('registerForm').addEventListener('submit', function(e) {
+    const dob = document.getElementById('dob').value;
+    const fullName = document.getElementById('full_name').value;
+    const email = document.getElementById('email').value;
+    
+    if (!dob || !fullName || !email) {
+        e.preventDefault();
+        alert('Please fill in all required fields');
+        return;
+    }
+    
+    // Show password info
+    if (dob) {
+        const dobParts = dob.split('-');
+        const password = dobParts[2] + dobParts[1] + dobParts[0];
+        
+        if (confirm(`Your login password will be: ${password}\n\nDo you want to continue?`)) {
+            // Continue with form submission
+        } else {
+            e.preventDefault();
+        }
+    }
+});
+</script>
+{% endblock %}

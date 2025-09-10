@@ -1,0 +1,5798 @@
+[
+  {
+    "question": "What is the angle of reflection if the angle of incidence is 36°?",
+    "user_answer": "36°",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "What is the angle of reflection if the angle of incidence is 36°?",
+    "user_answer": "72°",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "What is the angle of reflection if the angle of incidence is 36°?",
+    "user_answer": "18°",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "What is the angle of reflection if the angle of incidence is 36°?",
+    "user_answer": "0°",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which law states that the angle of incidence equals the angle of reflection?",
+    "user_answer": "First law of reflection",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Which law states that the angle of incidence equals the angle of reflection?",
+    "user_answer": "Snell's law",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which law states that the angle of incidence equals the angle of reflection?",
+    "user_answer": "Law of refraction",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which law states that the angle of incidence equals the angle of reflection?",
+    "user_answer": "Second law of motion",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The incident ray, reflected ray and the normal at the point of incidence all lie in:",
+    "user_answer": "Same plane",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "The incident ray, reflected ray and the normal at the point of incidence all lie in:",
+    "user_answer": "Different planes",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The incident ray, reflected ray and the normal at the point of incidence all lie in:",
+    "user_answer": "No plane",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The incident ray, reflected ray and the normal at the point of incidence all lie in:",
+    "user_answer": "Parallel planes",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Image formed by a plane mirror is always:",
+    "user_answer": "Virtual and erect",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Image formed by a plane mirror is always:",
+    "user_answer": "Real and inverted",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Image formed by a plane mirror is always:",
+    "user_answer": "Virtual and inverted",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Image formed by a plane mirror is always:",
+    "user_answer": "Real and erect",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "What causes lateral inversion in mirror images?",
+    "user_answer": "Reflection from a plane mirror",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "What causes lateral inversion in mirror images?",
+    "user_answer": "Refraction",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "What causes lateral inversion in mirror images?",
+    "user_answer": "Diffraction",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "What causes lateral inversion in mirror images?",
+    "user_answer": "Absorption",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A highly polished surface like a mirror reflects:",
+    "user_answer": "Most of the incident light",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "A highly polished surface like a mirror reflects:",
+    "user_answer": "No light",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A highly polished surface like a mirror reflects:",
+    "user_answer": "Only some light",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A highly polished surface like a mirror reflects:",
+    "user_answer": "All incident light",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A small opaque object in the path of light casts a:",
+    "user_answer": "Sharp shadow",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "A small opaque object in the path of light casts a:",
+    "user_answer": "No shadow",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A small opaque object in the path of light casts a:",
+    "user_answer": "Faint shadow",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A small opaque object in the path of light casts a:",
+    "user_answer": "Colored shadow",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which one is the correct sequence in reflection from a mirror?",
+    "user_answer": "Incident ray → Normal → Reflected ray",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Which one is the correct sequence in reflection from a mirror?",
+    "user_answer": "Normal → Incident ray → Reflected ray",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which one is the correct sequence in reflection from a mirror?",
+    "user_answer": "Reflected ray → Normal → Incident ray",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which one is the correct sequence in reflection from a mirror?",
+    "user_answer": "Normal → Reflected ray → Incident ray",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The image formed by a plane mirror is as far behind the mirror as:",
+    "user_answer": "The object is in front of it",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "The image formed by a plane mirror is as far behind the mirror as:",
+    "user_answer": "Half the object's distance",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The image formed by a plane mirror is as far behind the mirror as:",
+    "user_answer": "Twice the object's distance",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The image formed by a plane mirror is as far behind the mirror as:",
+    "user_answer": "At the focal point",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "In a dark room, objects are not visible because:",
+    "user_answer": "No light to reflect to our eyes",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "In a dark room, objects are not visible because:",
+    "user_answer": "No refraction",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "In a dark room, objects are not visible because:",
+    "user_answer": "No absorption",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "In a dark room, objects are not visible because:",
+    "user_answer": "Strong shadows",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which device uses multiple reflections for viewing inside a body?",
+    "user_answer": "Endoscope",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Which device uses multiple reflections for viewing inside a body?",
+    "user_answer": "Microscope",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which device uses multiple reflections for viewing inside a body?",
+    "user_answer": "Telescope",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which device uses multiple reflections for viewing inside a body?",
+    "user_answer": "Spectrometer",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "On increasing the angle of incidence on a plane mirror, what happens to the angle of reflection?",
+    "user_answer": "It increases equally",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "On increasing the angle of incidence on a plane mirror, what happens to the angle of reflection?",
+    "user_answer": "It decreases",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "On increasing the angle of incidence on a plane mirror, what happens to the angle of reflection?",
+    "user_answer": "Remains same",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "On increasing the angle of incidence on a plane mirror, what happens to the angle of reflection?",
+    "user_answer": "Reduces to zero",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which phenomenon does NOT involve reflection?",
+    "user_answer": "Rainbow formation",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Which phenomenon does NOT involve reflection?",
+    "user_answer": "Image in mirror",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which phenomenon does NOT involve reflection?",
+    "user_answer": "Seeing objects in daylight",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which phenomenon does NOT involve reflection?",
+    "user_answer": "Rearview mirror vision",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Refraction of light happens because:",
+    "user_answer": "Light changes speed in different media",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Refraction of light happens because:",
+    "user_answer": "Light gets absorbed",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Refraction of light happens because:",
+    "user_answer": "Light reflects",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Refraction of light happens because:",
+    "user_answer": "Light splits",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When light enters glass from air, it bends:",
+    "user_answer": "Towards the normal",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "When light enters glass from air, it bends:",
+    "user_answer": "Away from the normal",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When light enters glass from air, it bends:",
+    "user_answer": "Does not bend",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When light enters glass from air, it bends:",
+    "user_answer": "Back to air",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "In refraction, the incident ray, refracted ray, and normal all lie in:",
+    "user_answer": "Same plane",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "In refraction, the incident ray, refracted ray, and normal all lie in:",
+    "user_answer": "Different planes",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "In refraction, the incident ray, refracted ray, and normal all lie in:",
+    "user_answer": "Parallel planes",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "In refraction, the incident ray, refracted ray, and normal all lie in:",
+    "user_answer": "Random planes",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Snell's law relates:",
+    "user_answer": "Angle of incidence and angle of refraction",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Snell's law relates:",
+    "user_answer": "Angle of reflection and angle of incidence",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Snell's law relates:",
+    "user_answer": "Intensity of light",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Snell's law relates:",
+    "user_answer": "Reflection and refraction angle",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The refractive index of diamond is:",
+    "user_answer": "2.42",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "The refractive index of diamond is:",
+    "user_answer": "1.31",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The refractive index of diamond is:",
+    "user_answer": "1.52",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The refractive index of diamond is:",
+    "user_answer": "1.33",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A pencil appears bent when placed in water due to:",
+    "user_answer": "Refraction of light",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "A pencil appears bent when placed in water due to:",
+    "user_answer": "Reflection",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A pencil appears bent when placed in water due to:",
+    "user_answer": "Absorption",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A pencil appears bent when placed in water due to:",
+    "user_answer": "Scattering",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The speed of light is highest in:",
+    "user_answer": "Vacuum",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "The speed of light is highest in:",
+    "user_answer": "Water",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The speed of light is highest in:",
+    "user_answer": "Glass",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The speed of light is highest in:",
+    "user_answer": "Diamond",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When light passes from a denser to a rarer medium, it:",
+    "user_answer": "Bends away from the normal",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "When light passes from a denser to a rarer medium, it:",
+    "user_answer": "Bends towards the normal",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When light passes from a denser to a rarer medium, it:",
+    "user_answer": "Does not bend",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When light passes from a denser to a rarer medium, it:",
+    "user_answer": "Reflects",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Letters seen through a glass slab appear raised. This is due to:",
+    "user_answer": "Refraction",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Letters seen through a glass slab appear raised. This is due to:",
+    "user_answer": "Reflection",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Letters seen through a glass slab appear raised. This is due to:",
+    "user_answer": "Diffraction",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Letters seen through a glass slab appear raised. This is due to:",
+    "user_answer": "Interference",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which physical quantity is not linked to refractive index?",
+    "user_answer": "Frequency of light",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Which physical quantity is not linked to refractive index?",
+    "user_answer": "Speed of light",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which physical quantity is not linked to refractive index?",
+    "user_answer": "Angle of refraction",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which physical quantity is not linked to refractive index?",
+    "user_answer": "Speed in the medium",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "If the refractive index of water is 1.33, what happens to light speed as it enters water?",
+    "user_answer": "It decreases",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "If the refractive index of water is 1.33, what happens to light speed as it enters water?",
+    "user_answer": "Remains same",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "If the refractive index of water is 1.33, what happens to light speed as it enters water?",
+    "user_answer": "Increases",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "If the refractive index of water is 1.33, what happens to light speed as it enters water?",
+    "user_answer": "Increases then decreases",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A coin at the bottom of a water bucket appears raised due to:",
+    "user_answer": "Refraction",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "A coin at the bottom of a water bucket appears raised due to:",
+    "user_answer": "Reflection",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A coin at the bottom of a water bucket appears raised due to:",
+    "user_answer": "Diffraction",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A coin at the bottom of a water bucket appears raised due to:",
+    "user_answer": "Polarisation",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When light passes through a rectangular glass slab, the emergent ray is:",
+    "user_answer": "Parallel to the incident ray",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "When light passes through a rectangular glass slab, the emergent ray is:",
+    "user_answer": "Bends towards normal",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When light passes through a rectangular glass slab, the emergent ray is:",
+    "user_answer": "Bends away",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When light passes through a rectangular glass slab, the emergent ray is:",
+    "user_answer": "Perpendicular to incident",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A concave mirror's reflecting surface curves:",
+    "user_answer": "Inwards",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "A concave mirror's reflecting surface curves:",
+    "user_answer": "Outwards",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A concave mirror's reflecting surface curves:",
+    "user_answer": "Flat",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A concave mirror's reflecting surface curves:",
+    "user_answer": "Irregularly",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The radius of curvature (R) of a spherical mirror is related to its focal length (f) by:",
+    "user_answer": "R = 2f",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "The radius of curvature (R) of a spherical mirror is related to its focal length (f) by:",
+    "user_answer": "R = f",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The radius of curvature (R) of a spherical mirror is related to its focal length (f) by:",
+    "user_answer": "R = f/2",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The radius of curvature (R) of a spherical mirror is related to its focal length (f) by:",
+    "user_answer": "R = 3f",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The point on the surface of a mirror which is the centre is called:",
+    "user_answer": "Pole (P)",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "The point on the surface of a mirror which is the centre is called:",
+    "user_answer": "Focus (F)",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The point on the surface of a mirror which is the centre is called:",
+    "user_answer": "Centre of curvature (C)",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The point on the surface of a mirror which is the centre is called:",
+    "user_answer": "Vertex",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Convex mirrors are preferred in vehicles because:",
+    "user_answer": "They give a wider field of view",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Convex mirrors are preferred in vehicles because:",
+    "user_answer": "Magnify image",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Convex mirrors are preferred in vehicles because:",
+    "user_answer": "Form real images",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Convex mirrors are preferred in vehicles because:",
+    "user_answer": "Do not form image",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which mirror gives an enlarged and erect image when the object is between pole and focus?",
+    "user_answer": "Concave mirror",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Which mirror gives an enlarged and erect image when the object is between pole and focus?",
+    "user_answer": "Convex mirror",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which mirror gives an enlarged and erect image when the object is between pole and focus?",
+    "user_answer": "Plane mirror",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which mirror gives an enlarged and erect image when the object is between pole and focus?",
+    "user_answer": "None",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Images formed behind a convex mirror are always:",
+    "user_answer": "Virtual and erect",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Images formed behind a convex mirror are always:",
+    "user_answer": "Real and inverted",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Images formed behind a convex mirror are always:",
+    "user_answer": "Magnified",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Images formed behind a convex mirror are always:",
+    "user_answer": "Enlarged",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The principal axis of a spherical mirror is the line passing through which two points?",
+    "user_answer": "Pole and centre of curvature",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "The principal axis of a spherical mirror is the line passing through which two points?",
+    "user_answer": "Focus and pole",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The principal axis of a spherical mirror is the line passing through which two points?",
+    "user_answer": "Focus and centre",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The principal axis of a spherical mirror is the line passing through which two points?",
+    "user_answer": "Pole and focus",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "For a concave mirror, if the object is at the centre of curvature, the size of the image is:",
+    "user_answer": "Same as object",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "For a concave mirror, if the object is at the centre of curvature, the size of the image is:",
+    "user_answer": "Magnified",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "For a concave mirror, if the object is at the centre of curvature, the size of the image is:",
+    "user_answer": "Diminished",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "For a concave mirror, if the object is at the centre of curvature, the size of the image is:",
+    "user_answer": "No image",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Mirror formula is given by:",
+    "user_answer": "1/v + 1/u = 1/f",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Mirror formula is given by:",
+    "user_answer": "v + u = f",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Mirror formula is given by:",
+    "user_answer": "1/v - 1/u = f",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Mirror formula is given by:",
+    "user_answer": "v/u = f",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Magnification in mirrors is given by:",
+    "user_answer": "Height of image / height of object",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Magnification in mirrors is given by:",
+    "user_answer": "Image distance / object distance",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Magnification in mirrors is given by:",
+    "user_answer": "Focal length / object height",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Magnification in mirrors is given by:",
+    "user_answer": "None",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which mirror is used in torches and headlights?",
+    "user_answer": "Concave mirror",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Which mirror is used in torches and headlights?",
+    "user_answer": "Convex mirror",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which mirror is used in torches and headlights?",
+    "user_answer": "Plane mirror",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which mirror is used in torches and headlights?",
+    "user_answer": "Parabolic mirror",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "If the radius of curvature is 30 cm, what is the focal length?",
+    "user_answer": "15 cm",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "If the radius of curvature is 30 cm, what is the focal length?",
+    "user_answer": "30 cm",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "If the radius of curvature is 30 cm, what is the focal length?",
+    "user_answer": "10 cm",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "If the radius of curvature is 30 cm, what is the focal length?",
+    "user_answer": "20 cm",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A dentist uses which type of mirror to see larger images of teeth?",
+    "user_answer": "Concave mirror",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "A dentist uses which type of mirror to see larger images of teeth?",
+    "user_answer": "Convex mirror",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A dentist uses which type of mirror to see larger images of teeth?",
+    "user_answer": "Plane mirror",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A dentist uses which type of mirror to see larger images of teeth?",
+    "user_answer": "Spherical lens",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A lens thicker in the middle than at the edges is called:",
+    "user_answer": "Convex lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "A lens thicker in the middle than at the edges is called:",
+    "user_answer": "Concave lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A lens thicker in the middle than at the edges is called:",
+    "user_answer": "Cylindrical lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A lens thicker in the middle than at the edges is called:",
+    "user_answer": "Prism",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which lens diverges parallel rays of light?",
+    "user_answer": "Concave lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Which lens diverges parallel rays of light?",
+    "user_answer": "Convex lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which lens diverges parallel rays of light?",
+    "user_answer": "Prism",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Which lens diverges parallel rays of light?",
+    "user_answer": "Glass slab",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The central point of a lens through which a ray passes undeviated is:",
+    "user_answer": "Optical centre",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "The central point of a lens through which a ray passes undeviated is:",
+    "user_answer": "Focus",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The central point of a lens through which a ray passes undeviated is:",
+    "user_answer": "Pole",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The central point of a lens through which a ray passes undeviated is:",
+    "user_answer": "Centre of curvature",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The lens formula is:",
+    "user_answer": "1/v - 1/u = 1/f",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "The lens formula is:",
+    "user_answer": "v - u = f",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The lens formula is:",
+    "user_answer": "1/v + 1/u = 1/f",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The lens formula is:",
+    "user_answer": "v + u = f",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Magnification by a lens is also given by:",
+    "user_answer": "v/u",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Magnification by a lens is also given by:",
+    "user_answer": "u/v",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Magnification by a lens is also given by:",
+    "user_answer": "h'/h",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Magnification by a lens is also given by:",
+    "user_answer": "h/h'",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The SI unit of power of a lens is:",
+    "user_answer": "Dioptre",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "The SI unit of power of a lens is:",
+    "user_answer": "Watt",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The SI unit of power of a lens is:",
+    "user_answer": "Meter",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The SI unit of power of a lens is:",
+    "user_answer": "Joule",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The focal length of a lens of power 2D is:",
+    "user_answer": "0.5 m",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "The focal length of a lens of power 2D is:",
+    "user_answer": "2 m",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The focal length of a lens of power 2D is:",
+    "user_answer": "-0.5 m",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "The focal length of a lens of power 2D is:",
+    "user_answer": "5 m",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A lens with negative focal length is:",
+    "user_answer": "Concave lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "A lens with negative focal length is:",
+    "user_answer": "Convex lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A lens with negative focal length is:",
+    "user_answer": "Prism",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A lens with negative focal length is:",
+    "user_answer": "Spherical mirror",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "For reading small letters, the best lens is:",
+    "user_answer": "Convex lens of short focal length",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "For reading small letters, the best lens is:",
+    "user_answer": "Concave lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "For reading small letters, the best lens is:",
+    "user_answer": "Plane lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "For reading small letters, the best lens is:",
+    "user_answer": "Convex lens, long focal length",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A lens always giving a virtual, erect, diminished image is:",
+    "user_answer": "Concave lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "A lens always giving a virtual, erect, diminished image is:",
+    "user_answer": "Convex lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A lens always giving a virtual, erect, diminished image is:",
+    "user_answer": "Bifocal lens",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A lens always giving a virtual, erect, diminished image is:",
+    "user_answer": "Prism",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When an object is placed at 2F of a convex lens, the image size is:",
+    "user_answer": "Equal to object size",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "When an object is placed at 2F of a convex lens, the image size is:",
+    "user_answer": "Magnified",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When an object is placed at 2F of a convex lens, the image size is:",
+    "user_answer": "Reduced",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "When an object is placed at 2F of a convex lens, the image size is:",
+    "user_answer": "No image",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Combination of two lenses of +2D and -1D, the net power is:",
+    "user_answer": "1 D",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "Combination of two lenses of +2D and -1D, the net power is:",
+    "user_answer": "3 D",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Combination of two lenses of +2D and -1D, the net power is:",
+    "user_answer": "-1 D",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "Combination of two lenses of +2D and -1D, the net power is:",
+    "user_answer": "0 D",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A converging lens in camera is used to:",
+    "user_answer": "Form sharp image",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "strong"
+  },
+  {
+    "question": "A converging lens in camera is used to:",
+    "user_answer": "Magnify image",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A converging lens in camera is used to:",
+    "user_answer": "Invert image",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "A converging lens in camera is used to:",
+    "user_answer": "Split white light",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "label": "weak"
+  },
+  {
+    "question": "What is the transparent front part of the eye called?",
+    "user_answer": "Cornea",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "What is the transparent front part of the eye called?",
+    "user_answer": "Retina",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the transparent front part of the eye called?",
+    "user_answer": "Iris",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the transparent front part of the eye called?",
+    "user_answer": "Lens",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The diameter of the human eyeball is approximately:",
+    "user_answer": "2.3 cm",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "The diameter of the human eyeball is approximately:",
+    "user_answer": "3.2 cm",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The diameter of the human eyeball is approximately:",
+    "user_answer": "1.5 cm",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The diameter of the human eyeball is approximately:",
+    "user_answer": "4.0 cm",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which part of the eye regulates the amount of light entering?",
+    "user_answer": "Pupil",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which part of the eye regulates the amount of light entering?",
+    "user_answer": "Cornea",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which part of the eye regulates the amount of light entering?",
+    "user_answer": "Retina",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which part of the eye regulates the amount of light entering?",
+    "user_answer": "Optic nerve",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which structure is a muscular diaphragm behind the cornea?",
+    "user_answer": "Iris",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which structure is a muscular diaphragm behind the cornea?",
+    "user_answer": "Lens",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which structure is a muscular diaphragm behind the cornea?",
+    "user_answer": "Retina",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which structure is a muscular diaphragm behind the cornea?",
+    "user_answer": "Pupil",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The retina contains thousands of:",
+    "user_answer": "Light-sensitive cells",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "The retina contains thousands of:",
+    "user_answer": "Blood vessels",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The retina contains thousands of:",
+    "user_answer": "Muscles",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The retina contains thousands of:",
+    "user_answer": "Pigments",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The eye lens forms an image of the object at which part of the eye?",
+    "user_answer": "Retina",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "The eye lens forms an image of the object at which part of the eye?",
+    "user_answer": "Cornea",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The eye lens forms an image of the object at which part of the eye?",
+    "user_answer": "Iris",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The eye lens forms an image of the object at which part of the eye?",
+    "user_answer": "Pupil",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The function of the optic nerve is to:",
+    "user_answer": "Carry electrical signals to the brain",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "The function of the optic nerve is to:",
+    "user_answer": "Regulate light",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The function of the optic nerve is to:",
+    "user_answer": "Adjust lens curvature",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The function of the optic nerve is to:",
+    "user_answer": "Focus light",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the function of the ciliary muscles?",
+    "user_answer": "Change the curvature of the lens",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "What is the function of the ciliary muscles?",
+    "user_answer": "Control pupil",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the function of the ciliary muscles?",
+    "user_answer": "Activate photoreceptors",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the function of the ciliary muscles?",
+    "user_answer": "Move eyeball",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which part of the eye is compared with the lens in a camera?",
+    "user_answer": "Crystalline lens",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which part of the eye is compared with the lens in a camera?",
+    "user_answer": "Retina",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which part of the eye is compared with the lens in a camera?",
+    "user_answer": "Cornea",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which part of the eye is compared with the lens in a camera?",
+    "user_answer": "Optic nerve",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The fluid between the lens and retina is called:",
+    "user_answer": "Vitreous humour",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "The fluid between the lens and retina is called:",
+    "user_answer": "Aqueous humour",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The fluid between the lens and retina is called:",
+    "user_answer": "Blood",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The fluid between the lens and retina is called:",
+    "user_answer": "Plasma",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which part helps in fine adjustment of the focal length?",
+    "user_answer": "Crystalline lens",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which part helps in fine adjustment of the focal length?",
+    "user_answer": "Cornea",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which part helps in fine adjustment of the focal length?",
+    "user_answer": "Retina",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which part helps in fine adjustment of the focal length?",
+    "user_answer": "Sclera",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What causes cataract in old age?",
+    "user_answer": "Crystalline lens becomes cloudy",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "What causes cataract in old age?",
+    "user_answer": "Retina damage",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What causes cataract in old age?",
+    "user_answer": "Cornea hardens",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What causes cataract in old age?",
+    "user_answer": "Pupil shrinks",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "How are signals generated in the retina conveyed to the brain?",
+    "user_answer": "Via optic nerve",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "How are signals generated in the retina conveyed to the brain?",
+    "user_answer": "Pupil",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "How are signals generated in the retina conveyed to the brain?",
+    "user_answer": "Sclera",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "How are signals generated in the retina conveyed to the brain?",
+    "user_answer": "Iris",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Myopia is also called:",
+    "user_answer": "Near-sightedness",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Myopia is also called:",
+    "user_answer": "Far-sightedness",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Myopia is also called:",
+    "user_answer": "Presbyopia",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Myopia is also called:",
+    "user_answer": "Astigmatism",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which lens is used to correct myopia?",
+    "user_answer": "Concave lens",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which lens is used to correct myopia?",
+    "user_answer": "Convex lens",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which lens is used to correct myopia?",
+    "user_answer": "Bifocal lens",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which lens is used to correct myopia?",
+    "user_answer": "Cylindrical lens",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Hypermetropia is also called:",
+    "user_answer": "Far-sightedness",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Hypermetropia is also called:",
+    "user_answer": "Near-sightedness",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Hypermetropia is also called:",
+    "user_answer": "Astigmatism",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Hypermetropia is also called:",
+    "user_answer": "Presbyopia",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Eye-glasses with which lens are used for hypermetropia?",
+    "user_answer": "Convex lens",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Eye-glasses with which lens are used for hypermetropia?",
+    "user_answer": "Concave lens",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Eye-glasses with which lens are used for hypermetropia?",
+    "user_answer": "Bifocal lens",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Eye-glasses with which lens are used for hypermetropia?",
+    "user_answer": "Spherical lens",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The near point of a normal eye is about:",
+    "user_answer": "25 cm",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "The near point of a normal eye is about:",
+    "user_answer": "2.5 m",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The near point of a normal eye is about:",
+    "user_answer": "25 m",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The near point of a normal eye is about:",
+    "user_answer": "2.5 cm",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Presbyopia arises because of:",
+    "user_answer": "Weakening of ciliary muscles",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Presbyopia arises because of:",
+    "user_answer": "Long eyeball",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Presbyopia arises because of:",
+    "user_answer": "Short eyeball",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Presbyopia arises because of:",
+    "user_answer": "Curved cornea",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which defect can be corrected by bifocal lenses?",
+    "user_answer": "Both myopia and hypermetropia together",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which defect can be corrected by bifocal lenses?",
+    "user_answer": "Myopia alone",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which defect can be corrected by bifocal lenses?",
+    "user_answer": "Hypermetropia alone",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which defect can be corrected by bifocal lenses?",
+    "user_answer": "Astigmatism",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "A person with myopia cannot see:",
+    "user_answer": "Distant objects clearly",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "A person with myopia cannot see:",
+    "user_answer": "Nearby objects clearly",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "A person with myopia cannot see:",
+    "user_answer": "Colours",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "A person with myopia cannot see:",
+    "user_answer": "Shapes",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Hypermetropia occurs when the focal length of the eye lens is:",
+    "user_answer": "Too long",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Hypermetropia occurs when the focal length of the eye lens is:",
+    "user_answer": "Too short",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Hypermetropia occurs when the focal length of the eye lens is:",
+    "user_answer": "Normal",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Hypermetropia occurs when the focal length of the eye lens is:",
+    "user_answer": "Constant",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "In myopic eye, the image is formed:",
+    "user_answer": "In front of retina",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "In myopic eye, the image is formed:",
+    "user_answer": "On retina",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "In myopic eye, the image is formed:",
+    "user_answer": "Behind retina",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "In myopic eye, the image is formed:",
+    "user_answer": "On cornea",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which defect usually recedes the near point far away in elderly?",
+    "user_answer": "Presbyopia",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which defect usually recedes the near point far away in elderly?",
+    "user_answer": "Myopia",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which defect usually recedes the near point far away in elderly?",
+    "user_answer": "Astigmatism",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which defect usually recedes the near point far away in elderly?",
+    "user_answer": "Colour blindness",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "A corrective lens of power -2D is for:",
+    "user_answer": "Myopia",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "A corrective lens of power -2D is for:",
+    "user_answer": "Hypermetropia",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "A corrective lens of power -2D is for:",
+    "user_answer": "Presbyopia",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "A corrective lens of power -2D is for:",
+    "user_answer": "Cataract",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the far point of a normal human eye?",
+    "user_answer": "Infinity",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "What is the far point of a normal human eye?",
+    "user_answer": "1 m",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the far point of a normal human eye?",
+    "user_answer": "25 cm",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the far point of a normal human eye?",
+    "user_answer": "2.5 m",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Splitting of white light into its component colours is called:",
+    "user_answer": "Dispersion",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Splitting of white light into its component colours is called:",
+    "user_answer": "Refraction",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Splitting of white light into its component colours is called:",
+    "user_answer": "Scattering",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Splitting of white light into its component colours is called:",
+    "user_answer": "Reflection",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the shape of a glass prism?",
+    "user_answer": "Triangular",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "What is the shape of a glass prism?",
+    "user_answer": "Rectangular",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the shape of a glass prism?",
+    "user_answer": "Circular",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the shape of a glass prism?",
+    "user_answer": "Square",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which colour bends the most in dispersion through a prism?",
+    "user_answer": "Violet",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which colour bends the most in dispersion through a prism?",
+    "user_answer": "Red",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which colour bends the most in dispersion through a prism?",
+    "user_answer": "Green",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which colour bends the most in dispersion through a prism?",
+    "user_answer": "Blue",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The band of colours formed due to dispersion is called:",
+    "user_answer": "Spectrum",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "The band of colours formed due to dispersion is called:",
+    "user_answer": "Ray",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The band of colours formed due to dispersion is called:",
+    "user_answer": "Beam",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The band of colours formed due to dispersion is called:",
+    "user_answer": "Halo",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the acronym for the sequence of rainbow colours?",
+    "user_answer": "VIBGYOR",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "What is the acronym for the sequence of rainbow colours?",
+    "user_answer": "ROYGBIV",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the acronym for the sequence of rainbow colours?",
+    "user_answer": "BROYGBI",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the acronym for the sequence of rainbow colours?",
+    "user_answer": "RGBYVIO",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Rainbow forms due to:",
+    "user_answer": "Dispersion, refraction, and internal reflection",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Rainbow forms due to:",
+    "user_answer": "Diffraction",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Rainbow forms due to:",
+    "user_answer": "Absorption",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Rainbow forms due to:",
+    "user_answer": "Scattering only",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "In a spectrum, which colour is at the top (least bent)?",
+    "user_answer": "Red",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "In a spectrum, which colour is at the top (least bent)?",
+    "user_answer": "Violet",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "In a spectrum, which colour is at the top (least bent)?",
+    "user_answer": "Green",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "In a spectrum, which colour is at the top (least bent)?",
+    "user_answer": "Blue",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Rainbow is always formed in the sky:",
+    "user_answer": "Opposite direction to Sun",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Rainbow is always formed in the sky:",
+    "user_answer": "Towards Sun",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Rainbow is always formed in the sky:",
+    "user_answer": "Above Sun",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Rainbow is always formed in the sky:",
+    "user_answer": "Beside Sun",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Splitting of sunlight through water droplets causes:",
+    "user_answer": "Rainbow",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Splitting of sunlight through water droplets causes:",
+    "user_answer": "Twinkling",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Splitting of sunlight through water droplets causes:",
+    "user_answer": "Scattering",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Splitting of sunlight through water droplets causes:",
+    "user_answer": "Refraction",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Angle between the emergent ray and incident ray in a prism is called:",
+    "user_answer": "Angle of deviation",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Angle between the emergent ray and incident ray in a prism is called:",
+    "user_answer": "Angle of incidence",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Angle between the emergent ray and incident ray in a prism is called:",
+    "user_answer": "Angle of refraction",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Angle between the emergent ray and incident ray in a prism is called:",
+    "user_answer": "Angle of dispersion",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "In Newton's experiment, what recombined the spectrum into white light?",
+    "user_answer": "Another identical prism (inverted)",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "In Newton's experiment, what recombined the spectrum into white light?",
+    "user_answer": "A mirror",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "In Newton's experiment, what recombined the spectrum into white light?",
+    "user_answer": "A lens",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "In Newton's experiment, what recombined the spectrum into white light?",
+    "user_answer": "A coloured filter",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which phenomenon explains sun's white light giving seven colours in rainbow?",
+    "user_answer": "Dispersion",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which phenomenon explains sun's white light giving seven colours in rainbow?",
+    "user_answer": "Refraction",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which phenomenon explains sun's white light giving seven colours in rainbow?",
+    "user_answer": "Scattering",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which phenomenon explains sun's white light giving seven colours in rainbow?",
+    "user_answer": "Absorption",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "A spectrum of sunlight contains:",
+    "user_answer": "Seven colours",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "A spectrum of sunlight contains:",
+    "user_answer": "Four colours",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "A spectrum of sunlight contains:",
+    "user_answer": "Two colours",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "A spectrum of sunlight contains:",
+    "user_answer": "Eight colours",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Scattering of light by colloidal particles is called:",
+    "user_answer": "Tyndall effect",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Scattering of light by colloidal particles is called:",
+    "user_answer": "Refraction",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Scattering of light by colloidal particles is called:",
+    "user_answer": "Dispersion",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Scattering of light by colloidal particles is called:",
+    "user_answer": "Reflection",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The blue colour of sky is due to:",
+    "user_answer": "Scattering of shorter wavelengths",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "The blue colour of sky is due to:",
+    "user_answer": "Absorption",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The blue colour of sky is due to:",
+    "user_answer": "Reflection",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The blue colour of sky is due to:",
+    "user_answer": "Diffraction",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Red light is used in danger signals because:",
+    "user_answer": "It is least scattered by atmosphere",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Red light is used in danger signals because:",
+    "user_answer": "It is most scattered",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Red light is used in danger signals because:",
+    "user_answer": "It is bright",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Red light is used in danger signals because:",
+    "user_answer": "Short wavelength",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which type of particles scatter blue light strongly?",
+    "user_answer": "Very fine particles (smaller than wavelength)",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which type of particles scatter blue light strongly?",
+    "user_answer": "Large dust particles",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which type of particles scatter blue light strongly?",
+    "user_answer": "Water droplets",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which type of particles scatter blue light strongly?",
+    "user_answer": "Smoke",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Why does the sky appear dark to astronauts?",
+    "user_answer": "Absence of atmospheric scattering",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Why does the sky appear dark to astronauts?",
+    "user_answer": "Strong absorption",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Why does the sky appear dark to astronauts?",
+    "user_answer": "All light scattered",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Why does the sky appear dark to astronauts?",
+    "user_answer": "High altitude absorption",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which effect makes the path of a beam visible in a smoke-filled room?",
+    "user_answer": "Tyndall effect",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which effect makes the path of a beam visible in a smoke-filled room?",
+    "user_answer": "Reflection",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which effect makes the path of a beam visible in a smoke-filled room?",
+    "user_answer": "Absorption",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which effect makes the path of a beam visible in a smoke-filled room?",
+    "user_answer": "Diffusion",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "At sunrise and sunset, the sun appears red because:",
+    "user_answer": "Blue light is scattered away",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "At sunrise and sunset, the sun appears red because:",
+    "user_answer": "Red light is scattered more",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "At sunrise and sunset, the sun appears red because:",
+    "user_answer": "No scattering",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "At sunrise and sunset, the sun appears red because:",
+    "user_answer": "Absorption of blue light",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Scattering of light depends on:",
+    "user_answer": "Particle size and wavelength",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Scattering of light depends on:",
+    "user_answer": "Colour",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Scattering of light depends on:",
+    "user_answer": "Lens size",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Scattering of light depends on:",
+    "user_answer": "Intensity",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The sky would appear _____ if there was no atmosphere.",
+    "user_answer": "Dark",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "The sky would appear _____ if there was no atmosphere.",
+    "user_answer": "Blue",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The sky would appear _____ if there was no atmosphere.",
+    "user_answer": "Red",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "The sky would appear _____ if there was no atmosphere.",
+    "user_answer": "Grey",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What phenomenon is observed when sunlight passes through a dense forest canopy?",
+    "user_answer": "Scattering by water droplets",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "What phenomenon is observed when sunlight passes through a dense forest canopy?",
+    "user_answer": "Refraction",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What phenomenon is observed when sunlight passes through a dense forest canopy?",
+    "user_answer": "Absorption",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What phenomenon is observed when sunlight passes through a dense forest canopy?",
+    "user_answer": "Reflection",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which colour has the longest wavelength in visible spectrum?",
+    "user_answer": "Red",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Which colour has the longest wavelength in visible spectrum?",
+    "user_answer": "Blue",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which colour has the longest wavelength in visible spectrum?",
+    "user_answer": "Green",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Which colour has the longest wavelength in visible spectrum?",
+    "user_answer": "Violet",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Why are 'danger' signals visible from far?",
+    "user_answer": "Red light gets least scattered",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Why are 'danger' signals visible from far?",
+    "user_answer": "Red light gets absorbed",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Why are 'danger' signals visible from far?",
+    "user_answer": "Red light is most intense",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Why are 'danger' signals visible from far?",
+    "user_answer": "Blue light is stronger",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Sunset appears red because:",
+    "user_answer": "Blue is scattered, red reaches observer",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "strong"
+  },
+  {
+    "question": "Sunset appears red because:",
+    "user_answer": "Red is reflected",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Sunset appears red because:",
+    "user_answer": "Red wavelength short",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "Sunset appears red because:",
+    "user_answer": "Blue absorbed",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "label": "weak"
+  },
+  {
+    "question": "What is the Ohm's Law formula?",
+    "user_answer": "V = IR",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "What is the Ohm's Law formula?",
+    "user_answer": "I = VR",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "What is the Ohm's Law formula?",
+    "user_answer": "R = IV",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "What is the Ohm's Law formula?",
+    "user_answer": "V = I + R",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "The SI unit of resistance is:",
+    "user_answer": "Ohm (Ω)",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "The SI unit of resistance is:",
+    "user_answer": "Ampere",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "The SI unit of resistance is:",
+    "user_answer": "Coulomb",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "The SI unit of resistance is:",
+    "user_answer": "Watt",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If current increases through a resistor, the voltage across it:",
+    "user_answer": "Increases",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "If current increases through a resistor, the voltage across it:",
+    "user_answer": "Decreases",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If current increases through a resistor, the voltage across it:",
+    "user_answer": "Remains constant",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If current increases through a resistor, the voltage across it:",
+    "user_answer": "Becomes zero",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Resistance of a conductor depends on:",
+    "user_answer": "Length, area, material, temperature",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Resistance of a conductor depends on:",
+    "user_answer": "Current only",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Resistance of a conductor depends on:",
+    "user_answer": "Voltage only",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Resistance of a conductor depends on:",
+    "user_answer": "Shape only",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "For a fixed resistance, if voltage doubles, current:",
+    "user_answer": "Doubles",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "For a fixed resistance, if voltage doubles, current:",
+    "user_answer": "Halves",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "For a fixed resistance, if voltage doubles, current:",
+    "user_answer": "Quadruples",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "For a fixed resistance, if voltage doubles, current:",
+    "user_answer": "Remains same",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which quantity is not related by Ohm's Law?",
+    "user_answer": "Power",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Which quantity is not related by Ohm's Law?",
+    "user_answer": "Voltage",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which quantity is not related by Ohm's Law?",
+    "user_answer": "Current",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which quantity is not related by Ohm's Law?",
+    "user_answer": "Resistance",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If resistance is 20 Ω, current is 0.5 A, what is voltage?",
+    "user_answer": "10 V",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "If resistance is 20 Ω, current is 0.5 A, what is voltage?",
+    "user_answer": "40 V",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If resistance is 20 Ω, current is 0.5 A, what is voltage?",
+    "user_answer": "0.025 V",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If resistance is 20 Ω, current is 0.5 A, what is voltage?",
+    "user_answer": "4 V",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In Ohm's Law, resistance is constant if:",
+    "user_answer": "Temperature does not change",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "In Ohm's Law, resistance is constant if:",
+    "user_answer": "Voltage changes",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In Ohm's Law, resistance is constant if:",
+    "user_answer": "Current changes",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In Ohm's Law, resistance is constant if:",
+    "user_answer": "Shape changes",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which has higher resistance: thin wire or thick wire of same material?",
+    "user_answer": "Thin wire",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Which has higher resistance: thin wire or thick wire of same material?",
+    "user_answer": "Thick wire",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which has higher resistance: thin wire or thick wire of same material?",
+    "user_answer": "Both same",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which has higher resistance: thin wire or thick wire of same material?",
+    "user_answer": "Depends on length",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If a wire's length doubles (area constant), resistance:",
+    "user_answer": "Doubles",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "If a wire's length doubles (area constant), resistance:",
+    "user_answer": "Halves",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If a wire's length doubles (area constant), resistance:",
+    "user_answer": "Quadruples",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If a wire's length doubles (area constant), resistance:",
+    "user_answer": "One-fourth",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Resistivity depends on:",
+    "user_answer": "Material only",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Resistivity depends on:",
+    "user_answer": "Length",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Resistivity depends on:",
+    "user_answer": "Area",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Resistivity depends on:",
+    "user_answer": "Current",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which is the best conductor: Silver, Copper, or Iron?",
+    "user_answer": "Silver",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Which is the best conductor: Silver, Copper, or Iron?",
+    "user_answer": "Copper",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which is the best conductor: Silver, Copper, or Iron?",
+    "user_answer": "Iron",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which is the best conductor: Silver, Copper, or Iron?",
+    "user_answer": "Nickel",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If V = 30 V and R = 6 Ω, I = ?",
+    "user_answer": "5 A",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "If V = 30 V and R = 6 Ω, I = ?",
+    "user_answer": "0.2 A",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If V = 30 V and R = 6 Ω, I = ?",
+    "user_answer": "0.5 A",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If V = 30 V and R = 6 Ω, I = ?",
+    "user_answer": "36 A",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "An ammeter is always connected:",
+    "user_answer": "In series",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "An ammeter is always connected:",
+    "user_answer": "In parallel",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "An ammeter is always connected:",
+    "user_answer": "In both",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "An ammeter is always connected:",
+    "user_answer": "None",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A voltmeter is always connected:",
+    "user_answer": "In parallel",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "A voltmeter is always connected:",
+    "user_answer": "In series",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A voltmeter is always connected:",
+    "user_answer": "In both",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A voltmeter is always connected:",
+    "user_answer": "None",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In series circuit, total resistance is:",
+    "user_answer": "Sum of all resistances",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "In series circuit, total resistance is:",
+    "user_answer": "Product of all",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In series circuit, total resistance is:",
+    "user_answer": "Lowest resistance",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In series circuit, total resistance is:",
+    "user_answer": "Average resistance",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In parallel circuit, total resistance is:",
+    "user_answer": "Less than the smallest resistance",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "In parallel circuit, total resistance is:",
+    "user_answer": "Greater than largest resistance",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In parallel circuit, total resistance is:",
+    "user_answer": "Sum of all",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In parallel circuit, total resistance is:",
+    "user_answer": "Equal to smallest resistance",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In series circuit, current through each resistor is:",
+    "user_answer": "Same",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "In series circuit, current through each resistor is:",
+    "user_answer": "Different",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In series circuit, current through each resistor is:",
+    "user_answer": "Depends on resistor",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In series circuit, current through each resistor is:",
+    "user_answer": "Sum of currents",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In parallel circuit, voltage across each branch is:",
+    "user_answer": "Same",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "In parallel circuit, voltage across each branch is:",
+    "user_answer": "Different",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In parallel circuit, voltage across each branch is:",
+    "user_answer": "Depends on current",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In parallel circuit, voltage across each branch is:",
+    "user_answer": "Zero",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "What happens if one device fails in series circuit?",
+    "user_answer": "Circuit is broken, all stop",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "What happens if one device fails in series circuit?",
+    "user_answer": "No effect",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "What happens if one device fails in series circuit?",
+    "user_answer": "Current increases",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "What happens if one device fails in series circuit?",
+    "user_answer": "Devices work as usual",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A schematic diagram uses:",
+    "user_answer": "Symbols for components",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "A schematic diagram uses:",
+    "user_answer": "Pictures",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A schematic diagram uses:",
+    "user_answer": "Values only",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A schematic diagram uses:",
+    "user_answer": "Only wires",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If three resistors are connected in parallel, total current is:",
+    "user_answer": "Sum of branch currents",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "If three resistors are connected in parallel, total current is:",
+    "user_answer": "Sum of voltages",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If three resistors are connected in parallel, total current is:",
+    "user_answer": "Smallest current",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If three resistors are connected in parallel, total current is:",
+    "user_answer": "Largest current",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which arrangement is best for household wiring?",
+    "user_answer": "Parallel",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Which arrangement is best for household wiring?",
+    "user_answer": "Series",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which arrangement is best for household wiring?",
+    "user_answer": "Both",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which arrangement is best for household wiring?",
+    "user_answer": "None",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In parallel, current divides according to:",
+    "user_answer": "Resistance of branches",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "In parallel, current divides according to:",
+    "user_answer": "Voltage only",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In parallel, current divides according to:",
+    "user_answer": "Area of wire",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In parallel, current divides according to:",
+    "user_answer": "Power consumption",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which will cause more bulbs to glow brighter?",
+    "user_answer": "Parallel connection",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Which will cause more bulbs to glow brighter?",
+    "user_answer": "Series connection",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which will cause more bulbs to glow brighter?",
+    "user_answer": "Both same",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which will cause more bulbs to glow brighter?",
+    "user_answer": "Depends on battery",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If ammeter is wrongly connected in parallel, what happens?",
+    "user_answer": "May get damaged",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "If ammeter is wrongly connected in parallel, what happens?",
+    "user_answer": "No effect",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If ammeter is wrongly connected in parallel, what happens?",
+    "user_answer": "Current increases",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "If ammeter is wrongly connected in parallel, what happens?",
+    "user_answer": "Circuit is safe",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Formula for electrical power is:",
+    "user_answer": "P = VI",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Formula for electrical power is:",
+    "user_answer": "P = V/I",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Formula for electrical power is:",
+    "user_answer": "P = IR",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Formula for electrical power is:",
+    "user_answer": "P = V + I",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "The SI unit of power is:",
+    "user_answer": "Watt (W)",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "The SI unit of power is:",
+    "user_answer": "Ampere",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "The SI unit of power is:",
+    "user_answer": "Volt",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "The SI unit of power is:",
+    "user_answer": "Joule",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Joule's law of heating states that heat produced is proportional to:",
+    "user_answer": "I²Rt",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Joule's law of heating states that heat produced is proportional to:",
+    "user_answer": "VRt",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Joule's law of heating states that heat produced is proportional to:",
+    "user_answer": "R²It",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Joule's law of heating states that heat produced is proportional to:",
+    "user_answer": "VIt",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "An electric iron rated 220 V, 440 W draws current:",
+    "user_answer": "2 A",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "An electric iron rated 220 V, 440 W draws current:",
+    "user_answer": "1 A",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "An electric iron rated 220 V, 440 W draws current:",
+    "user_answer": "10 A",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "An electric iron rated 220 V, 440 W draws current:",
+    "user_answer": "220 A",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Commercial unit of electrical energy is:",
+    "user_answer": "kWh (kilowatt hour)",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Commercial unit of electrical energy is:",
+    "user_answer": "Watt",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Commercial unit of electrical energy is:",
+    "user_answer": "Ampere hour",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Commercial unit of electrical energy is:",
+    "user_answer": "Joule",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which quantity is energy consumed per unit time?",
+    "user_answer": "Power",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Which quantity is energy consumed per unit time?",
+    "user_answer": "Current",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which quantity is energy consumed per unit time?",
+    "user_answer": "Voltage",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which quantity is energy consumed per unit time?",
+    "user_answer": "Resistance",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Heat produced in a resistor for a given current depends on:",
+    "user_answer": "Resistance and time",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Heat produced in a resistor for a given current depends on:",
+    "user_answer": "Voltage only",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Heat produced in a resistor for a given current depends on:",
+    "user_answer": "Area only",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Heat produced in a resistor for a given current depends on:",
+    "user_answer": "Length only",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which formula gives maximum heat for fixed voltage?",
+    "user_answer": "H = V²t/R",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Which formula gives maximum heat for fixed voltage?",
+    "user_answer": "H = IRt",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which formula gives maximum heat for fixed voltage?",
+    "user_answer": "H = VIt",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which formula gives maximum heat for fixed voltage?",
+    "user_answer": "H = I²R",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Most power is dissipated when:",
+    "user_answer": "Current and voltage are maximum",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Most power is dissipated when:",
+    "user_answer": "Resistance maximum",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Most power is dissipated when:",
+    "user_answer": "Area maximum",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Most power is dissipated when:",
+    "user_answer": "Length maximum",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Fuse wire melts due to:",
+    "user_answer": "Overheating by excess current",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Fuse wire melts due to:",
+    "user_answer": "Low voltage",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Fuse wire melts due to:",
+    "user_answer": "Zero current",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Fuse wire melts due to:",
+    "user_answer": "High resistance",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Tungsten is used for bulb filaments because:",
+    "user_answer": "High melting point",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Tungsten is used for bulb filaments because:",
+    "user_answer": "Low cost",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Tungsten is used for bulb filaments because:",
+    "user_answer": "Shiny surface",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Tungsten is used for bulb filaments because:",
+    "user_answer": "High resistivity",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Power consumed by device at 2A current, 220V is:",
+    "user_answer": "440 W",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Power consumed by device at 2A current, 220V is:",
+    "user_answer": "110 W",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Power consumed by device at 2A current, 220V is:",
+    "user_answer": "220 W",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Power consumed by device at 2A current, 220V is:",
+    "user_answer": "22 W",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Heating effect in electric iron is mainly due to:",
+    "user_answer": "Joule's heating",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Heating effect in electric iron is mainly due to:",
+    "user_answer": "Friction",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Heating effect in electric iron is mainly due to:",
+    "user_answer": "Radiation",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Heating effect in electric iron is mainly due to:",
+    "user_answer": "Magnetic effect",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Electric fuse works on the principle of:",
+    "user_answer": "Heating effect of current",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Electric fuse works on the principle of:",
+    "user_answer": "Magnetic effect",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Electric fuse works on the principle of:",
+    "user_answer": "Chemical effect",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Electric fuse works on the principle of:",
+    "user_answer": "Splitting effect",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Fuse is connected in:",
+    "user_answer": "Series",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Fuse is connected in:",
+    "user_answer": "Parallel",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Fuse is connected in:",
+    "user_answer": "Both",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Fuse is connected in:",
+    "user_answer": "None",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which metal is commonly used for household fuse wire?",
+    "user_answer": "Lead or copper",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Which metal is commonly used for household fuse wire?",
+    "user_answer": "Gold",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which metal is commonly used for household fuse wire?",
+    "user_answer": "Iron",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which metal is commonly used for household fuse wire?",
+    "user_answer": "Silver",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Safety device to protect appliances from excess current is:",
+    "user_answer": "Fuse",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Safety device to protect appliances from excess current is:",
+    "user_answer": "Ammeter",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Safety device to protect appliances from excess current is:",
+    "user_answer": "Voltmeter",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Safety device to protect appliances from excess current is:",
+    "user_answer": "Transformer",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Earthing is important because it:",
+    "user_answer": "Prevents electric shocks",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Earthing is important because it:",
+    "user_answer": "Saves electricity",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Earthing is important because it:",
+    "user_answer": "Reduces voltage",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Earthing is important because it:",
+    "user_answer": "Increases power",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In household wiring, the colour code for earth wire is:",
+    "user_answer": "Green",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "In household wiring, the colour code for earth wire is:",
+    "user_answer": "Red",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In household wiring, the colour code for earth wire is:",
+    "user_answer": "Black",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "In household wiring, the colour code for earth wire is:",
+    "user_answer": "Yellow",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A fuse wire should have:",
+    "user_answer": "Low melting point",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "A fuse wire should have:",
+    "user_answer": "High melting point",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A fuse wire should have:",
+    "user_answer": "High resistance",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A fuse wire should have:",
+    "user_answer": "Shiny surface",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "What will happen if earth wire is not connected?",
+    "user_answer": "Risk of electric shock",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "What will happen if earth wire is not connected?",
+    "user_answer": "No effect",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "What will happen if earth wire is not connected?",
+    "user_answer": "Increase in current",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "What will happen if earth wire is not connected?",
+    "user_answer": "Faster devices",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Why is household wiring done in parallel?",
+    "user_answer": "So each device gets full voltage",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Why is household wiring done in parallel?",
+    "user_answer": "For safety",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Why is household wiring done in parallel?",
+    "user_answer": "To reduce cost",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Why is household wiring done in parallel?",
+    "user_answer": "So each device has same current",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A fuse rated 5A will:",
+    "user_answer": "Melt if current exceeds 5A",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "A fuse rated 5A will:",
+    "user_answer": "Protect against high voltage",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A fuse rated 5A will:",
+    "user_answer": "Work as switch",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "A fuse rated 5A will:",
+    "user_answer": "Increase resistance",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Thick wires for transmission are used because:",
+    "user_answer": "Less resistance, less heating",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Thick wires for transmission are used because:",
+    "user_answer": "More resistance",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Thick wires for transmission are used because:",
+    "user_answer": "More heating",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Thick wires for transmission are used because:",
+    "user_answer": "Less voltage drop",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which is not an application of electric safety devices?",
+    "user_answer": "Increase energy use",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Which is not an application of electric safety devices?",
+    "user_answer": "Prevent fire",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which is not an application of electric safety devices?",
+    "user_answer": "Protect appliances",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Which is not an application of electric safety devices?",
+    "user_answer": "Reduce electric shock",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Why are aluminium and copper used for transmission wires?",
+    "user_answer": "Low resistivity and good conductivity",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "strong"
+  },
+  {
+    "question": "Why are aluminium and copper used for transmission wires?",
+    "user_answer": "High melting point",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Why are aluminium and copper used for transmission wires?",
+    "user_answer": "Easy to insulate",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Why are aluminium and copper used for transmission wires?",
+    "user_answer": "Heavy weight",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "label": "weak"
+  },
+  {
+    "question": "Magnetic field lines around a bar magnet emerge from the _______ pole and merge at the _______ pole.",
+    "user_answer": "North, south",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Magnetic field lines around a bar magnet emerge from the _______ pole and merge at the _______ pole.",
+    "user_answer": "South, north",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Magnetic field lines around a bar magnet emerge from the _______ pole and merge at the _______ pole.",
+    "user_answer": "East, west",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Magnetic field lines around a bar magnet emerge from the _______ pole and merge at the _______ pole.",
+    "user_answer": "West, east",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Field lines inside a bar magnet move from:",
+    "user_answer": "South to north",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Field lines inside a bar magnet move from:",
+    "user_answer": "North to south",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Field lines inside a bar magnet move from:",
+    "user_answer": "East to west",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Field lines inside a bar magnet move from:",
+    "user_answer": "South to east",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which instrument uses a small bar magnet to show magnetic fields?",
+    "user_answer": "Compass needle",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Which instrument uses a small bar magnet to show magnetic fields?",
+    "user_answer": "Galvanometer",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which instrument uses a small bar magnet to show magnetic fields?",
+    "user_answer": "Voltmeter",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which instrument uses a small bar magnet to show magnetic fields?",
+    "user_answer": "Electrometer",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The strength of the magnetic field is indicated by:",
+    "user_answer": "Closeness of field lines",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "The strength of the magnetic field is indicated by:",
+    "user_answer": "Length of field lines",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The strength of the magnetic field is indicated by:",
+    "user_answer": "Colour of field lines",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The strength of the magnetic field is indicated by:",
+    "user_answer": "Direction of field lines",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "No two magnetic field lines ever:",
+    "user_answer": "Cross each other",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "No two magnetic field lines ever:",
+    "user_answer": "Merge",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "No two magnetic field lines ever:",
+    "user_answer": "Are straight",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "No two magnetic field lines ever:",
+    "user_answer": "Bend",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Magnetic field lines around a straight current-carrying wire are:",
+    "user_answer": "Concentric circles",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Magnetic field lines around a straight current-carrying wire are:",
+    "user_answer": "Parallel lines",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Magnetic field lines around a straight current-carrying wire are:",
+    "user_answer": "Radial lines",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Magnetic field lines around a straight current-carrying wire are:",
+    "user_answer": "Straight lines",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What rule determines the direction of magnetic field around a wire?",
+    "user_answer": "Right-hand thumb rule",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "What rule determines the direction of magnetic field around a wire?",
+    "user_answer": "Fleming's left-hand rule",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What rule determines the direction of magnetic field around a wire?",
+    "user_answer": "Snell's law",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What rule determines the direction of magnetic field around a wire?",
+    "user_answer": "Ampere's law",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Increasing the current through a wire _____ the strength of its magnetic field.",
+    "user_answer": "Increases",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Increasing the current through a wire _____ the strength of its magnetic field.",
+    "user_answer": "Decreases",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Increasing the current through a wire _____ the strength of its magnetic field.",
+    "user_answer": "Does not change",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Increasing the current through a wire _____ the strength of its magnetic field.",
+    "user_answer": "Reverses",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The magnetic field produced by a solenoid is similar to:",
+    "user_answer": "Bar magnet",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "The magnetic field produced by a solenoid is similar to:",
+    "user_answer": "Straight wire",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The magnetic field produced by a solenoid is similar to:",
+    "user_answer": "Electric bulb",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The magnetic field produced by a solenoid is similar to:",
+    "user_answer": "Battery",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Inside a long solenoid, the magnetic field is:",
+    "user_answer": "Uniform",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Inside a long solenoid, the magnetic field is:",
+    "user_answer": "Zero",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Inside a long solenoid, the magnetic field is:",
+    "user_answer": "Non-uniform",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Inside a long solenoid, the magnetic field is:",
+    "user_answer": "Radial",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What effect does moving a compass away from a current-carrying wire have?",
+    "user_answer": "Deflection decreases",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "What effect does moving a compass away from a current-carrying wire have?",
+    "user_answer": "Deflection increases",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What effect does moving a compass away from a current-carrying wire have?",
+    "user_answer": "Direction reverses",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What effect does moving a compass away from a current-carrying wire have?",
+    "user_answer": "No effect",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "At the centre of a circular loop carrying current, the magnetic field lines are:",
+    "user_answer": "Almost straight",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "At the centre of a circular loop carrying current, the magnetic field lines are:",
+    "user_answer": "Highly curved",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "At the centre of a circular loop carrying current, the magnetic field lines are:",
+    "user_answer": "Zero",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "At the centre of a circular loop carrying current, the magnetic field lines are:",
+    "user_answer": "Radial",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What is the shape of magnetic field lines produced by a circular coil?",
+    "user_answer": "Concentric circles outside, straight inside",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "What is the shape of magnetic field lines produced by a circular coil?",
+    "user_answer": "Straight",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What is the shape of magnetic field lines produced by a circular coil?",
+    "user_answer": "Only circles",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What is the shape of magnetic field lines produced by a circular coil?",
+    "user_answer": "Parallel lines",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A soft iron core wrapped with copper wire behaves as:",
+    "user_answer": "Electromagnet",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "A soft iron core wrapped with copper wire behaves as:",
+    "user_answer": "Bar magnet",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A soft iron core wrapped with copper wire behaves as:",
+    "user_answer": "Capacitor",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A soft iron core wrapped with copper wire behaves as:",
+    "user_answer": "Transformer",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which device converts electrical energy into mechanical energy?",
+    "user_answer": "Electric motor",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Which device converts electrical energy into mechanical energy?",
+    "user_answer": "Generator",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which device converts electrical energy into mechanical energy?",
+    "user_answer": "Electromagnet",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which device converts electrical energy into mechanical energy?",
+    "user_answer": "Stabilizer",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnets are widely used in:",
+    "user_answer": "Electric bells, cranes",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Electromagnets are widely used in:",
+    "user_answer": "Bulbs",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnets are widely used in:",
+    "user_answer": "Solar panels",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnets are widely used in:",
+    "user_answer": "Heaters",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which rule is used to determine force direction on a current-carrying conductor in magnetic field?",
+    "user_answer": "Fleming's left-hand rule",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Which rule is used to determine force direction on a current-carrying conductor in magnetic field?",
+    "user_answer": "Right-hand thumb rule",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which rule is used to determine force direction on a current-carrying conductor in magnetic field?",
+    "user_answer": "Ampere's law",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which rule is used to determine force direction on a current-carrying conductor in magnetic field?",
+    "user_answer": "Lenz's law",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Increasing current in a solenoid increases what property?",
+    "user_answer": "Magnetic field strength",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Increasing current in a solenoid increases what property?",
+    "user_answer": "Length",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Increasing current in a solenoid increases what property?",
+    "user_answer": "Temperature",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Increasing current in a solenoid increases what property?",
+    "user_answer": "Resistance",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What property must the core of an electromagnet have?",
+    "user_answer": "High permeability, soft iron",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "What property must the core of an electromagnet have?",
+    "user_answer": "High resistance",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What property must the core of an electromagnet have?",
+    "user_answer": "Plastic",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What property must the core of an electromagnet have?",
+    "user_answer": "Copper",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnets can be switched ON and OFF by:",
+    "user_answer": "Controlling electric current",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Electromagnets can be switched ON and OFF by:",
+    "user_answer": "Changing poles",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnets can be switched ON and OFF by:",
+    "user_answer": "Heating coil",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnets can be switched ON and OFF by:",
+    "user_answer": "Using a fuse",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "In an electric motor, rotation direction can be reversed by:",
+    "user_answer": "Reversing current or magnetic field",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "In an electric motor, rotation direction can be reversed by:",
+    "user_answer": "Changing fuse",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "In an electric motor, rotation direction can be reversed by:",
+    "user_answer": "Increasing length",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "In an electric motor, rotation direction can be reversed by:",
+    "user_answer": "Removing brushes",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which part of a motor reverses current direction in coil every half turn?",
+    "user_answer": "Commutator",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Which part of a motor reverses current direction in coil every half turn?",
+    "user_answer": "Brush",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which part of a motor reverses current direction in coil every half turn?",
+    "user_answer": "Armature",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which part of a motor reverses current direction in coil every half turn?",
+    "user_answer": "Core",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The magnetic field at centre of a coil increases if we:",
+    "user_answer": "Increase number of turns or current",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "The magnetic field at centre of a coil increases if we:",
+    "user_answer": "Use copper core",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The magnetic field at centre of a coil increases if we:",
+    "user_answer": "Heat the wire",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The magnetic field at centre of a coil increases if we:",
+    "user_answer": "Decrease number of turns",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which part moves in an electric motor?",
+    "user_answer": "Armature/coil",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Which part moves in an electric motor?",
+    "user_answer": "Brushes",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which part moves in an electric motor?",
+    "user_answer": "Commutator",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which part moves in an electric motor?",
+    "user_answer": "Core",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which device operates using Fleming's left-hand rule?",
+    "user_answer": "Electric motor",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Which device operates using Fleming's left-hand rule?",
+    "user_answer": "Transformer",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which device operates using Fleming's left-hand rule?",
+    "user_answer": "Electrolytic cell",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which device operates using Fleming's left-hand rule?",
+    "user_answer": "Solar panel",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnets are useful because:",
+    "user_answer": "Their strength is controllable",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Electromagnets are useful because:",
+    "user_answer": "Permanent",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnets are useful because:",
+    "user_answer": "Lightweight",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnets are useful because:",
+    "user_answer": "Always warm",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which device converts mechanical energy into electrical energy?",
+    "user_answer": "Generator",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Which device converts mechanical energy into electrical energy?",
+    "user_answer": "Motor",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which device converts mechanical energy into electrical energy?",
+    "user_answer": "Transformer",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which device converts mechanical energy into electrical energy?",
+    "user_answer": "Electromagnet",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The generation of current by changing magnetic flux is called:",
+    "user_answer": "Electromagnetic induction",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "The generation of current by changing magnetic flux is called:",
+    "user_answer": "Electromagnetism",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The generation of current by changing magnetic flux is called:",
+    "user_answer": "Resonance",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The generation of current by changing magnetic flux is called:",
+    "user_answer": "Electrolysis",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A device that produces an alternating current is called:",
+    "user_answer": "AC generator",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "A device that produces an alternating current is called:",
+    "user_answer": "DC generator",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A device that produces an alternating current is called:",
+    "user_answer": "Transformer",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A device that produces an alternating current is called:",
+    "user_answer": "Battery",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which type of generator uses a slip ring?",
+    "user_answer": "AC generator",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Which type of generator uses a slip ring?",
+    "user_answer": "DC generator",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which type of generator uses a slip ring?",
+    "user_answer": "Transformer",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which type of generator uses a slip ring?",
+    "user_answer": "Motor",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnetic induction depends on:",
+    "user_answer": "Change in magnetic field",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Electromagnetic induction depends on:",
+    "user_answer": "Strength of current",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnetic induction depends on:",
+    "user_answer": "Temperature",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Electromagnetic induction depends on:",
+    "user_answer": "Core type",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What part of a DC generator provides unidirectional current?",
+    "user_answer": "Split ring commutator",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "What part of a DC generator provides unidirectional current?",
+    "user_answer": "Slip ring",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What part of a DC generator provides unidirectional current?",
+    "user_answer": "Armature",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What part of a DC generator provides unidirectional current?",
+    "user_answer": "Brush",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "An electric current induced by moving a coil in a magnetic field is:",
+    "user_answer": "Induced current",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "An electric current induced by moving a coil in a magnetic field is:",
+    "user_answer": "Steady current",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "An electric current induced by moving a coil in a magnetic field is:",
+    "user_answer": "Reverse current",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "An electric current induced by moving a coil in a magnetic field is:",
+    "user_answer": "No current",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Faraday's law describes:",
+    "user_answer": "Electromagnetic induction",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Faraday's law describes:",
+    "user_answer": "Electromagnetism",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Faraday's law describes:",
+    "user_answer": "Motional resistance",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Faraday's law describes:",
+    "user_answer": "Ohm's Law",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Alternating current direction changes:",
+    "user_answer": "Periodically",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Alternating current direction changes:",
+    "user_answer": "Never",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Alternating current direction changes:",
+    "user_answer": "Every second",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Alternating current direction changes:",
+    "user_answer": "Only once",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A moving magnet near a coil produces:",
+    "user_answer": "Current in coil due to induction",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "A moving magnet near a coil produces:",
+    "user_answer": "Heating",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A moving magnet near a coil produces:",
+    "user_answer": "Sound",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A moving magnet near a coil produces:",
+    "user_answer": "Light",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which generator is used for battery charging?",
+    "user_answer": "DC generator",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Which generator is used for battery charging?",
+    "user_answer": "AC generator",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which generator is used for battery charging?",
+    "user_answer": "Auto-transformer",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which generator is used for battery charging?",
+    "user_answer": "Motor",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which law predicts direction of induced current?",
+    "user_answer": "Lenz's law",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Which law predicts direction of induced current?",
+    "user_answer": "Faraday's law",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which law predicts direction of induced current?",
+    "user_answer": "Fleming's left-hand rule",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which law predicts direction of induced current?",
+    "user_answer": "Right-hand thumb rule",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Current produced in a closed circuit by a changing magnetic field:",
+    "user_answer": "Induced current",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Current produced in a closed circuit by a changing magnetic field:",
+    "user_answer": "Direct current",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Current produced in a closed circuit by a changing magnetic field:",
+    "user_answer": "Alternating current",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Current produced in a closed circuit by a changing magnetic field:",
+    "user_answer": "Eddy current",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A transformer operates only with:",
+    "user_answer": "Alternating current",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "A transformer operates only with:",
+    "user_answer": "Direct current",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A transformer operates only with:",
+    "user_answer": "Either AC or DC",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A transformer operates only with:",
+    "user_answer": "Battery",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which core is used in transformers?",
+    "user_answer": "Soft iron core",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Which core is used in transformers?",
+    "user_answer": "Copper",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which core is used in transformers?",
+    "user_answer": "Plastic",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Which core is used in transformers?",
+    "user_answer": "Aluminium",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Step-up transformer increases:",
+    "user_answer": "Voltage",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Step-up transformer increases:",
+    "user_answer": "Current",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Step-up transformer increases:",
+    "user_answer": "Resistance",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Step-up transformer increases:",
+    "user_answer": "Power",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Step-down transformer decreases:",
+    "user_answer": "Voltage",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Step-down transformer decreases:",
+    "user_answer": "Current",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Step-down transformer decreases:",
+    "user_answer": "Frequency",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Step-down transformer decreases:",
+    "user_answer": "Power",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The voltage ratio in a transformer depends on:",
+    "user_answer": "Number of turns in coils",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "The voltage ratio in a transformer depends on:",
+    "user_answer": "Core thickness",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The voltage ratio in a transformer depends on:",
+    "user_answer": "Wire length",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "The voltage ratio in a transformer depends on:",
+    "user_answer": "Temperature",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A transformer does not work with:",
+    "user_answer": "Direct current",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "A transformer does not work with:",
+    "user_answer": "Alternating current",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A transformer does not work with:",
+    "user_answer": "Changing voltage",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A transformer does not work with:",
+    "user_answer": "Electromagnet",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What is the main function of a transformer?",
+    "user_answer": "Change voltage level",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "What is the main function of a transformer?",
+    "user_answer": "Generate electricity",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What is the main function of a transformer?",
+    "user_answer": "Convert AC to DC",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "What is the main function of a transformer?",
+    "user_answer": "Produce magnetic fields",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "High tension transmission uses:",
+    "user_answer": "Step-up transformer",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "High tension transmission uses:",
+    "user_answer": "Step-down transformer",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "High tension transmission uses:",
+    "user_answer": "Motor",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "High tension transmission uses:",
+    "user_answer": "Rectifier",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Transformer cores are laminated to:",
+    "user_answer": "Reduce eddy current loss",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Transformer cores are laminated to:",
+    "user_answer": "Increase current",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Transformer cores are laminated to:",
+    "user_answer": "Reduce voltage",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Transformer cores are laminated to:",
+    "user_answer": "Heat up faster",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Power losses in transformer are mainly due to:",
+    "user_answer": "Eddy currents, hysteresis, resistance",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "Power losses in transformer are mainly due to:",
+    "user_answer": "Short circuit",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Power losses in transformer are mainly due to:",
+    "user_answer": "High flux",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "Power losses in transformer are mainly due to:",
+    "user_answer": "Core shape",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A transformer has 100 turns in primary and 50 turns in secondary. What does it do?",
+    "user_answer": "Step-down voltage",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "A transformer has 100 turns in primary and 50 turns in secondary. What does it do?",
+    "user_answer": "Step-up voltage",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A transformer has 100 turns in primary and 50 turns in secondary. What does it do?",
+    "user_answer": "No effect",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "A transformer has 100 turns in primary and 50 turns in secondary. What does it do?",
+    "user_answer": "Reverse current",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "For home appliances, which transformer is most used?",
+    "user_answer": "Step-down transformer",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "strong"
+  },
+  {
+    "question": "For home appliances, which transformer is most used?",
+    "user_answer": "Step-up transformer",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "For home appliances, which transformer is most used?",
+    "user_answer": "Isolation transformer",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  },
+  {
+    "question": "For home appliances, which transformer is most used?",
+    "user_answer": "Autotransformer",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "label": "weak"
+  }
+]

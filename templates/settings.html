@@ -1,0 +1,217 @@
+{% extends "base.html" %}
+{% block title %}Settings - Class 10 Physics AI Tutor{% endblock %}
+
+{% block content %}
+<div class="container-fluid py-4">
+    <div class="row">
+        <div class="col-12">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="text-primary">
+                    <i class="fas fa-cog me-2"></i>Account Settings
+                </h2>
+                <a href="/dashboard" class="btn btn-outline-primary">
+                    <i class="fas fa-arrow-left me-2"></i>Back to Dashboard
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+            {% for category, message in messages %}
+                <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                    {{ message|safe }}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+    
+    <form method="POST">
+        <div class="row">
+            <!-- Personal Information -->
+            <div class="col-lg-6">
+                <div class="card shadow-sm mb-4">
+                    <div class="card-header">
+                        <h5 class="mb-0">
+                            <i class="fas fa-user text-primary me-2"></i>Personal Information
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" value="{{ user_info.full_name }}" readonly>
+                            <small class="form-text text-muted">Contact support to change your name</small>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" value="{{ user_info.email }}" readonly>
+                            <small class="form-text text-muted">Contact support to change your email</small>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label">Date of Birth</label>
+                            <input type="text" class="form-control" value="{{ user_info.dob }}" readonly>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="mobile_number" class="form-label">Mobile Number</label>
+                            <input type="tel" class="form-control" id="mobile_number" name="mobile_number" 
+                                   value="{{ user_info.mobile_number }}" placeholder="+91 9876543210">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="gender" class="form-label">Gender</label>
+                            <select class="form-select" id="gender" name="gender">
+                                <option value="">Select Gender</option>
+                                <option value="Male" {{ 'selected' if user_info.gender == 'Male' }}>Male</option>
+                                <option value="Female" {{ 'selected' if user_info.gender == 'Female' }}>Female</option>
+                                <option value="Other" {{ 'selected' if user_info.gender == 'Other' }}>Other</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Academic Information -->
+            <div class="col-lg-6">
+                <div class="card shadow-sm mb-4">
+                    <div class="card-header">
+                        <h5 class="mb-0">
+                            <i class="fas fa-graduation-cap text-success me-2"></i>Academic Information
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <label class="form-label">Current Class</label>
+                            <input type="text" class="form-control" value="Class {{ user_info.current_class }}" readonly>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="school_name" class="form-label">School/College Name</label>
+                            <input type="text" class="form-control" id="school_name" name="school_name" 
+                                   value="{{ user_info.school_name }}" placeholder="Your School Name">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="board" class="form-label">Board/University</label>
+                            <select class="form-select" id="board" name="board">
+                                <option value="CBSE" {{ 'selected' if user_info.board == 'CBSE' }}>CBSE</option>
+                                <option value="ICSE" {{ 'selected' if user_info.board == 'ICSE' }}>ICSE</option>
+                                <option value="State Board" {{ 'selected' if user_info.board == 'State Board' }}>State Board</option>
+                                <option value="Other" {{ 'selected' if user_info.board == 'Other' }}>Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label">Subjects</label>
+                            <input type="text" class="form-control" value="Physics" readonly>
+                            <small class="form-text text-muted">This tutor is specialized for Physics</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <!-- Learning Preferences -->
+            <div class="col-lg-6">
+                <div class="card shadow-sm mb-4">
+                    <div class="card-header">
+                        <h5 class="mb-0">
+                            <i class="fas fa-brain text-info me-2"></i>Learning Preferences
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <label class="form-label">Learning Goal</label>
+                            <input type="text" class="form-control" value="{{ user_info.learning_goal }}" readonly>
+                            <small class="form-text text-muted">Set during registration</small>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label">Language</label>
+                            <input type="text" class="form-control" value="{{ user_info.language }}" readonly>
+                            <small class="form-text text-muted">Contact support to change language</small>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="study_mode" class="form-label">Preferred Study Mode</label>
+                            <select class="form-select" id="study_mode" name="study_mode">
+                                <option value="Self-paced" {{ 'selected' if user_info.study_mode == 'Self-paced' }}>Self-paced Learning</option>
+                                <option value="Structured" {{ 'selected' if user_info.study_mode == 'Structured' }}>Structured Schedule</option>
+                                <option value="Intensive" {{ 'selected' if user_info.study_mode == 'Intensive' }}>Intensive Mode</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Notification Preferences -->
+            <div class="col-lg-6">
+                <div class="card shadow-sm mb-4">
+                    <div class="card-header">
+                        <h5 class="mb-0">
+                            <i class="fas fa-bell text-warning me-2"></i>Notification Preferences
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <label class="form-label">How would you like to receive notifications?</label>
+                            
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="email_notifications" 
+                                       name="notifications" value="email"
+                                       {{ 'checked' if 'email' in user_info.notification_preferences }}>
+                                <label class="form-check-label" for="email_notifications">
+                                    <i class="fas fa-envelope text-primary me-2"></i>Email Notifications
+                                </label>
+                            </div>
+                            
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="browser_notifications" 
+                                       name="notifications" value="browser"
+                                       {{ 'checked' if 'browser' in user_info.notification_preferences }}>
+                                <label class="form-check-label" for="browser_notifications">
+                                    <i class="fas fa-desktop text-info me-2"></i>Browser Notifications
+                                </label>
+                            </div>
+                            
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="study_reminders" 
+                                       name="notifications" value="reminders"
+                                       {{ 'checked' if 'reminders' in user_info.notification_preferences }}>
+                                <label class="form-check-label" for="study_reminders">
+                                    <i class="fas fa-clock text-success me-2"></i>Study Reminders
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="alert alert-info">
+                            <i class="fas fa-info-circle me-2"></i>
+                            <strong>Privacy:</strong> We respect your privacy and will only send relevant educational notifications.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Save Button -->
+        <div class="row">
+            <div class="col-12">
+                <div class="card shadow-sm">
+                    <div class="card-body text-center">
+                        <button type="submit" class="btn btn-primary btn-lg px-5">
+                            <i class="fas fa-save me-2"></i>Save Changes
+                        </button>
+                        <a href="/logout" class="btn btn-outline-danger ms-3">
+                            <i class="fas fa-sign-out-alt me-2"></i>Sign Out
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+{% endblock %}

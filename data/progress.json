@@ -1,0 +1,53 @@
+[
+    {
+        "chapter": "Light – Reflection and Refraction",
+        "correct_answer": "Speed decreases, bends towards the normal",
+        "deep_explanation": "### Explanation of Refraction 👍\n\nThe student's answer is incorrect because light slows down, not speeds up, when it enters a denser medium like glass from air.\n\n1.  **Speed of Light:** When light travels from air (a rarer medium) to glass (a denser medium), it *slows down*. Imagine running from a wide-open field (air) into a crowded market (glass); you naturally slow down.\n\n2.  **Bending of Light:** The change in speed causes the light ray to *bend towards the normal*. The *normal* is an imaginary line perpendicular to the surface at the point where the light enters. The bending happens because one side of the light wave slows down before the other, causing it to pivot. Think of a marching band turning a corner; the people on the inside slow down, and the line bends.\n\nSo, when light goes from air to glass, its **speed decreases**, and it **bends towards the normal.**\n",
+        "difficulty": "Hard",
+        "explanation": "**Understanding Light's Journey from Air to Glass**\n\nThe student's answer is partially correct, but the speed part is incorrect. When light enters a denser medium like glass from a rarer medium like air, it bends towards the normal, but its speed *decreases*, not increases.\n\nHere's why:\n\n1.  **Speed Change:** 👍 Light travels slower in denser mediums because it interacts more with the particles. Think of it like running through a crowded room (glass) versus an empty hallway (air).\n2.  **Bending Towards Normal:** The change in speed causes the light to bend. Imagine a marching band suddenly slowing down on one side; the entire line will pivot in that direction! This bending is *refraction*.\n\n",
+        "is_correct": false,
+        "question": "<p><strong>A ray of light travels from air into glass. What happens to its speed and direction?</strong> 🔎</p>\n",
+        "student_answer": "Speed increases, bends towards the normal",
+        "time_taken": 1849
+    },
+    {
+        "chapter": "Light – Reflection and Refraction",
+        "correct_answer": "Reflection of light by a mirror",
+        "deep_explanation": "### Explanation for Class 10 Student\n\nThe student's answer (rainbow formation) is actually explained by refraction, along with other phenomena! The correct answer is **reflection of light by a mirror**. Here's why:\n\n1.  **Refraction** is the *bending* of light as it passes from one transparent medium to another (like air to water, or air to glass). Rainbows are formed because sunlight is *refracted* as it enters raindrops, then *reflected* internally within the drops, and finally *refracted* again as it exits. 👍\n2.  **Mirrors** work by *reflection*. *Reflection* is when light bounces off a surface. A mirror has a reflective coating (usually metal) on the back of the glass that causes light to bounce back, allowing us to see our image. No bending *through* the material is happening, just bouncing *off* it.😃\n",
+        "difficulty": "Easy",
+        "explanation": "### Explanation\n\nThe student's answer is incorrect. Let's clarify why:\n\n**Refraction vs. Reflection**\n\n*   **Refraction** is the *bending* of light as it passes from one medium to another (like air to glass). Formation of rainbows involves refraction as sunlight enters water droplets. 👍\n*   **Reflection** is the *bouncing back* of light from a surface (like a mirror).\n\n1.  Mirrors use **reflection** to form images. Light rays hit the mirror's surface and bounce back, allowing us to see a reflection.\n2.  Rainbows are formed due to **refraction**, dispersion, and internal reflection of sunlight by water droplets.\n",
+        "is_correct": false,
+        "question": "<p><em>Which of the following phenomena is NOT explained by refraction?</em></p>\n",
+        "student_answer": "Formation of rainbows",
+        "time_taken": 3
+    },
+    {
+        "chapter": "Light – Reflection and Refraction",
+        "correct_answer": "Relationship between object-distance, image-distance, and focal length",
+        "difficulty": "Medium",
+        "is_correct": true,
+        "question": "<p>🌟<strong>What does the mirror formula 1/v + 1/u = 1/f represent?</strong>🌟</p>\n",
+        "student_answer": "Relationship between object-distance, image-distance, and focal length",
+        "time_taken": 43
+    },
+    {
+        "chapter": "Light – Reflection and Refraction",
+        "correct_answer": "Half its radius of curvature",
+        "difficulty": "Medium",
+        "is_correct": true,
+        "question": "<p><strong>The focal length of a spherical mirror is equal to...?</strong></p>\n",
+        "student_answer": "Half its radius of curvature",
+        "time_taken": 45
+    },
+    {
+        "question": "<p>✨ <em>What happens to the emergent ray when light passes through a rectangular glass slab?</em> ✨</p>\n",
+        "student_answer": "It bends towards the normal",
+        "correct_answer": "It is parallel to the incident ray",
+        "is_correct": false,
+        "chapter": "Light – Reflection and Refraction",
+        "time_taken": 8,
+        "difficulty": "Easy",
+        "explanation": "### Why the Student's Answer is Incorrect 👍\n\nThe student's answer is partially correct, but not complete.\n\n1.  **Refraction** happens at both surfaces. The ray *bends towards the normal* when entering the glass (rarer to denser) and *bends away from the normal* when exiting (denser to rarer).\n2.  The key is that the **emergent ray** is *parallel* to the **incident ray**. The glass slab causes a *lateral displacement*, meaning the light ray is shifted sideways, but the direction remains the same.\n",
+        "deep_explanation": "### Why the Student's Answer is Incorrect\n\nThe student's answer that the emergent ray \"bends towards the normal\" is incorrect, though partially true at one interface. While the light *does* bend *towards the normal* when entering the glass slab (rarer to denser medium), it bends *away from the normal* when exiting (denser to rarer medium). The crucial point is that the *net* effect is that the emergent ray is **parallel** to the incident ray, not just bent. 👍\n\nHere's a breakdown:\n\n1.  **Refraction at Entry:** When light enters the glass slab, it bends *towards the normal*. This is because light travels slower in glass than in air.\n2.  **Refraction at Exit:** When light exits the glass slab, it bends *away from the normal*. This is because light travels faster in air than in glass.\n3.  **Parallel Emergence:** Because the two surfaces of the rectangular slab are parallel, the amount of bending at entry is \"undone\" at exit. Thus, the *emergent ray* is parallel to the *incident ray*, though slightly shifted laterally.\n\nThink of it like driving a car straight and then taking two turns with equal angles to straighten again! You will go the same direction, but your position is shifted.\n"
+    }
+]

@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block title %}Sign In - Class 10 Physics AI Tutor{% endblock %}
+
+{% block content %}
+<div class="container-fluid py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-5">
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-success text-white text-center p-4">
+                    <h3 class="mb-2">
+                        <i class="fas fa-sign-in-alt me-2"></i>Welcome Back!
+                    </h3>
+                    <p class="mb-0 opacity-75">Sign in to continue your physics journey</p>
+                </div>
+                
+                <div class="card-body p-5">
+                    {% with messages = get_flashed_messages(with_categories=true) %}
+                        {% if messages %}
+                            {% for category, message in messages %}
+                                <div class="alert alert-{{ category }} alert-dismissible fade show" role="alert">
+                                    {{ message|safe }}
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                                </div>
+                            {% endfor %}
+                        {% endif %}
+                    {% endwith %}
+                    
+                    <form method="POST" action="{{ url_for('login') }}">
+                        <div class="mb-4">
+                            <label for="email" class="form-label">
+                                <i class="fas fa-envelope text-success me-2"></i>Email Address
+                            </label>
+                            <input type="email" class="form-control form-control-lg" id="email" 
+                                   name="email" required placeholder="your.email@example.com"
+                                   value="{{ request.form.email if request.form.email }}">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label for="dob_password" class="form-label">
+                                <i class="fas fa-key text-success me-2"></i>Date of Birth (Password)
+                            </label>
+                            <input type="text" class="form-control form-control-lg" id="dob_password" 
+                                   name="dob_password" required placeholder="DDMMYYYY (e.g., 15032005)"
+                                   pattern="[0-9]{8}" maxlength="8">
+                            <div class="form-text">
+                                Enter your date of birth in DDMMYYYY format
+                            </div>
+                        </div>
+                        
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-success btn-lg">
+                                <i class="fas fa-unlock me-2"></i>Sign In
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <hr class="my-4">
+                    
+                    <div class="text-center">
+                        <p class="mb-0">Don't have an account?</p>
+                        <a href="{{ url_for('register') }}" class="btn btn-outline-success">
+                            <i class="fas fa-user-plus me-2"></i>Create Account
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Help Card -->
+            <div class="card mt-4 border-warning">
+                <div class="card-body">
+                    <h6 class="card-title text-warning">
+                        <i class="fas fa-question-circle me-2"></i>Need Help?
+                    </h6>
+                    <p class="card-text small">
+                        <strong>Forgot your password format?</strong>
+                        <br>Your password is your date of birth in DDMMYYYY format.
+                        <br><em>Example: 15th March 2005 = 15032005</em>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.getElementById('dob_password').addEventListener('input', function(e) {
+    // Only allow numbers
+    this.value = this.value.replace(/[^0-9]/g, '');
+});
+</script>
+{% endblock %}

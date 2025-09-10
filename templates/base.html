@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Class 10 Physics AI Tutor{% endblock %}</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/chatbot.css') }}">
+    {% block additional_css %}{% endblock %}
+    
+    <!-- Physics Theme Colors -->
+    <style>
+        :root {
+            --physics-primary: #667eea;
+            --physics-secondary: #764ba2;
+            --physics-accent: #f093fb;
+            --physics-success: #28a745;
+            --physics-warning: #ffc107;
+            --physics-danger: #dc3545;
+            --physics-info: #17a2b8;
+        }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <!-- Enhanced Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background: linear-gradient(135deg, var(--physics-primary), var(--physics-secondary));">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="{{ url_for('index') }}">
+                <i class="fas fa-atom me-2 fs-4"></i>
+                <strong>⚡ Class 10 Physics AI Tutor</strong>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                {% if session.name %}
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('dashboard') }}">
+                            <i class="fas fa-chart-line me-1"></i>Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('quiz') }}">
+                            <i class="fas fa-brain me-1"></i>Physics Quiz
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('study_plan') }}">
+                            <i class="fas fa-calendar-alt me-1"></i>Study Plan
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('chatbot') }}">
+                            <i class="fas fa-robot me-1"></i>AI Doubt Solver
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-user-circle me-1"></i>{{ session.name }}
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/settings">
+                                <i class="fas fa-cog me-1"></i>Settings
+                            </a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="{{ url_for('logout') }}">
+                                <i class="fas fa-sign-out-alt me-1"></i>Log Out
+                            </a></li>
+                        </ul>
+                    </li>
+                </ul>
+                {% endif %}
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow-1">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Enhanced Footer -->
+    <footer class="mt-auto">
+        <div class="container py-2">
+            <div class="row align-items-center">
+                <div class="col-md-3">
+                    <div class="footer-brand">
+                        <i class="fas fa-atom me-2"></i>
+                        <strong>Physics AI Tutor</strong>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <div class="chapters-row">
+                        <div class="chapter-item">
+                            <span class="chapter-icon">💡</span>
+                            Light & Reflection
+                        </div>
+                        <div class="chapter-item">
+                            <span class="chapter-icon">👁️</span>
+                            Human Eye
+                        </div>
+                        <div class="chapter-item">
+                            <span class="chapter-icon">⚡</span>
+                            Electricity
+                        </div>
+                        <div class="chapter-item">
+                            <span class="chapter-icon">🧲</span>
+                            Magnetism
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-2">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="copyright">
+                        © 2025 CBSE Physics AI Tutor &nbsp;|&nbsp; 
+                        <i class="fas fa-graduation-cap"></i> Class 10
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+        <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/progress.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/reminder.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/study_plan_actions.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/performance_analytics.js') }}"></script>
+</head>
+    
+    <!-- Physics Animation Script -->
+    <script>
+        // Add physics-themed animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate physics badges
+            const badges = document.querySelectorAll('.physics-badges .badge');
+            badges.forEach((badge, index) => {
+                badge.style.animationDelay = `${index * 0.2}s`;
+                badge.classList.add('animate__animated', 'animate__pulse');
+            });
+        });
+    </script>
+    
+    {% block scripts %}{% endblock %}
+</body>
+</html>

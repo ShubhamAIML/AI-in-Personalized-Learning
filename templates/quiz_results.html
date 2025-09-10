@@ -1,0 +1,782 @@
+{% extends "base.html" %}
+{% block title %}Quiz Results - Class 10 Physics AI Tutor{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <!-- Performance Summary Card -->
+    <div class="row mb-4">
+        <div class="col-lg-10 mx-auto">
+            <div class="result-summary-card">
+                <!-- Quiz Info Banner -->
+                <div class="quiz-info-banner">
+                    <div class="quiz-detail">
+                        <i class="fas fa-book-open"></i>
+                        <span>Chapter: {{ "Light - Reflection and Refraction" if current_quiz_chapter == "1" else 
+                                       "The Human Eye and the Colourful World" if current_quiz_chapter == "2" else
+                                       "Electricity" if current_quiz_chapter == "3" else
+                                       "Magnetic Effects of Electric Current" if current_quiz_chapter == "4" else
+                                       current_quiz_chapter }}</span>
+                    </div>
+                    <div class="quiz-detail">
+                        <i class="fas fa-layer-group"></i>
+                        <span>Level: {{ quiz_difficulty|default('Medium')|title }}</span>
+                    </div>
+                    <div class="quiz-detail">
+                        <i class="fas fa-tasks"></i>
+                        <span>Questions: {{ correct_count + wrong_count }}</span>
+                    </div>
+                </div>
+
+                <div class="result-content">
+                    <!-- Left Section: Score and Grade -->
+                    <div class="result-score">
+                        <div class="score-wrapper">
+                            <div class="score-circle">
+                                <div class="score-circle-progress"></div>
+                                <div class="score-circle-inner">
+                                    <div class="score-text">
+                                        <span class="percentage">{{ score }}</span>
+                                        <span class="percent-symbol">%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="grade-badge {% if score >= 80 %}grade-a{% elif score >= 60 %}grade-b{% elif score >= 40 %}grade-c{% else %}grade-d{% endif %}">
+                                {% if score >= 80 %}A{% elif score >= 60 %}B{% elif score >= 40 %}C{% else %}D{% endif %}
+                            </div>
+                        </div>
+                        <!-- Performance Badge -->
+                        <div class="performance-badge 
+                            {% if score >= 80 %}badge-excellent
+                            {% elif score >= 60 %}badge-good
+                            {% else %}badge-practice{% endif %}">
+                            {% if score >= 80 %}
+                                🌟 Outstanding Performance!
+                            {% elif score >= 60 %}
+                                💪 Keep Up the Good Work!
+                            {% else %}
+                                📚 Keep Practicing, You'll Improve!
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <!-- Right Section: Stats -->
+                    <div class="result-stats">
+                        <div class="stat-item correct">
+                            <div class="stat-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="stat-details">
+                                <div class="stat-value">{{ correct_count }}</div>
+                                <div class="stat-label">Correct</div>
+                                <div class="stat-percent">{{ (correct_count / (correct_count + wrong_count) * 100)|round }}%</div>
+                            </div>
+                        </div>
+                        <div class="stat-item incorrect">
+                            <div class="stat-icon">
+                                <i class="fas fa-times"></i>
+                            </div>
+                            <div class="stat-details">
+                                <div class="stat-value">{{ wrong_count }}</div>
+                                <div class="stat-label">Incorrect</div>
+                                <div class="stat-percent">{{ (wrong_count / (correct_count + wrong_count) * 100)|round }}%</div>
+                            </div>
+                        </div>
+                        <div class="stat-item time">
+                            <div class="stat-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-details">
+                                <div class="stat-value">{{ time_taken }}</div>
+                                <div class="stat-label">Time Taken</div>
+                                <div class="stat-extra">mm:ss</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Stats Bar -->
+                <div class="bottom-stats-bar">
+                    <div class="accuracy-meter">
+                        <div class="accuracy-label">Accuracy</div>
+                        <div class="progress accuracy-progress">
+                            <div class="progress-bar" role="progressbar" 
+                                style="width: {{ (correct_count / (correct_count + wrong_count) * 100)|round }}%"
+                                aria-valuenow="{{ (correct_count / (correct_count + wrong_count) * 100)|round }}" 
+                                aria-valuemin="0" 
+                                aria-valuemax="100">
+                                {{ (correct_count / (correct_count + wrong_count) * 100)|round }}%
+                            </div>
+                        </div>
+                    </div>
+                    <div class="time-per-question">
+                        <i class="fas fa-stopwatch"></i>
+                        <span>Avg. Time per Question: 
+                            {% set minutes, seconds = time_taken.split(':') %}
+                            {% set total_seconds = minutes|int * 60 + seconds|int %}
+                            {% set avg_seconds = (total_seconds / (correct_count + wrong_count))|round %}
+                            {{ avg_seconds }} seconds
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Questions Review -->
+    <div class="row">
+        <div class="col-lg-10 mx-auto">
+            <!-- Questions Accordion -->
+            {% for question in questions %}
+            <div class="card mb-4 shadow-sm">
+                <!-- Question Header -->
+                <div class="card-header d-flex justify-content-between align-items-center 
+                    {% if question.is_correct %}bg-success text-white{% else %}bg-danger text-white{% endif %}">
+                    <h5 class="mb-0">Question {{ loop.index }}</h5>
+                    <div>
+                        {% if question.is_correct %}
+                            <i class="fas fa-check-circle me-1"></i> Correct
+                        {% else %}
+                            <i class="fas fa-times-circle me-1"></i> Incorrect
+                        {% endif %}
+                    </div>
+                </div>
+
+                <!-- Question Body -->
+                <div class="card-body">
+                    <!-- Question Text -->
+                    <h5 class="card-title mb-4">{{ question.question }}</h5>
+
+                    <!-- Options -->
+                    <div class="options-list mb-4">
+                        {% for option in question.options %}
+                        <div class="option-item p-3 mb-2 rounded
+                            {% if loop.index0 == question.correct_answer %}correct-answer
+                            {% elif loop.index0 == question.user_answer %}wrong-answer
+                            {% endif %}">
+                            <div class="d-flex align-items-center">
+                                <div class="option-marker me-3">{{ chr(65 + loop.index0) }}</div>
+                                <div class="flex-grow-1">{{ option }}</div>
+                                {% if loop.index0 == question.correct_answer %}
+                                    <div class="ms-2"><i class="fas fa-check text-success"></i></div>
+                                {% elif loop.index0 == question.user_answer %}
+                                    <div class="ms-2"><i class="fas fa-times text-danger"></i></div>
+                                {% endif %}
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+
+                    <!-- Short Explanation -->
+                    <div class="explanation p-3 mb-3 bg-light rounded">
+                        <h6><i class="fas fa-lightbulb text-warning me-2"></i>Quick Explanation:</h6>
+                        <p class="mb-0">{{ question.explanation }}</p>
+                    </div>
+
+                    <!-- Detail Button -->
+                    <button class="btn btn-primary" onclick="showDetailedExplanation('{{ loop.index0 }}')">
+                        <i class="fas fa-book-open me-2"></i>View Detailed Explanation
+                    </button>
+                </div>
+            </div>
+            {% endfor %}
+
+            <!-- Navigation Buttons -->
+            <div class="text-center mb-5">
+                <a href="{{ url_for('quiz') }}" class="btn btn-primary btn-lg me-3">
+                    <i class="fas fa-redo me-2"></i>Take Another Quiz
+                </a>
+                <a href="{{ url_for('dashboard') }}" class="btn btn-success btn-lg">
+                    <i class="fas fa-chart-line me-2"></i>View Dashboard
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Detailed Explanation Modal -->
+<div class="modal fade" id="explanationModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title">
+                    <i class="fas fa-book-reader me-2"></i>Detailed Explanation
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <!-- Question Section -->
+                <div class="question-section mb-4 p-3 bg-light rounded">
+                    <h5 class="mb-3 border-bottom pb-2 d-flex align-items-center">
+                        <i class="fas fa-question-circle text-primary me-2"></i>
+                        <span class="question-text">Loading question...</span>
+                    </h5>
+                    <div class="options-display"></div>
+                </div>
+                
+                <!-- Loading Animation -->
+                <div id="explanationLoader" class="text-center py-4 d-none">
+                    <div class="loader-brain">
+                        <i class="fas fa-brain text-primary" style="font-size: 3rem;"></i>
+                    </div>
+                    <p class="mt-3 mb-0">Generating detailed explanation...</p>
+                </div>
+
+                <!-- Explanation Content -->
+                <div class="explanation-content p-3">
+                    <!-- Content will be loaded dynamically -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.result-summary-card {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+/* Quiz Info Banner */
+.quiz-info-banner {
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.quiz-detail {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.4rem 0.8rem;
+    border-radius: 50px;
+    backdrop-filter: blur(5px);
+    font-weight: 500;
+}
+
+.quiz-detail i {
+    font-size: 1rem;
+}
+
+.result-content {
+    display: flex;
+    align-items: center;
+    padding: 1.5rem;
+    gap: 2rem;
+    position: relative;
+}
+
+/* Grade Badge */
+.score-wrapper {
+    position: relative;
+    margin-bottom: 1rem;
+}
+
+.grade-badge {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    animation: badge-pop 0.3s ease-out;
+}
+
+.grade-a {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.grade-b {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+}
+
+.grade-c {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+.grade-d {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+/* Bottom Stats Bar */
+.bottom-stats-bar {
+    background: #f8fafc;
+    padding: 1rem 2rem;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.accuracy-meter {
+    flex: 1;
+    min-width: 200px;
+}
+
+.accuracy-label {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 0.5rem;
+}
+
+.accuracy-progress {
+    height: 20px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.accuracy-progress .progress-bar {
+    background: linear-gradient(90deg, #6366f1 0%, #4f46e5 100%);
+    transition: width 1s ease-in-out;
+    font-size: 0.9rem;
+    font-weight: 600;
+    line-height: 20px;
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.time-per-question {
+    color: #64748b;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Animation for Grade Badge */
+@keyframes badge-pop {
+    0% {
+        transform: scale(0);
+    }
+    70% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.result-score {
+    flex: 0 0 auto;
+    text-align: center;
+}
+
+.score-circle {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    position: relative;
+    margin: 0 auto 1rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.score-circle-progress {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    position: absolute;
+    clip: rect(0, 140px, 140px, 70px);
+    transform: rotate(0deg);
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+}
+
+.score-circle-inner {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.score-text {
+    position: relative;
+    z-index: 1;
+    line-height: 1;
+}
+
+.score-text .percentage {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.score-text .percent-symbol {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #6c757d;
+}
+
+.performance-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    animation: badge-pulse 2s infinite;
+}
+
+.badge-excellent {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: white;
+}
+
+.badge-good {
+    background: linear-gradient(135deg, #fd7e14 0%, #ffc107 100%);
+    color: white;
+}
+
+.badge-practice {
+    background: linear-gradient(135deg, #dc3545 0%, #fd7e14 100%);
+    color: white;
+}
+
+.result-stats {
+    flex: 1;
+    display: flex;
+    gap: 2rem;
+    justify-content: space-around;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 100%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+}
+
+.stat-item:hover::before {
+    opacity: 1;
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 1.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-icon::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(transparent, rgba(255,255,255,0.3), transparent 30%);
+    animation: rotate 4s linear infinite;
+}
+
+.stat-item.correct {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(5, 150, 105, 0.1) 100%);
+}
+
+.stat-item.correct .stat-icon {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+}
+
+.stat-item.incorrect {
+    background: linear-gradient(135deg, rgba(239, 68, 68, 0.1) 0%, rgba(220, 38, 38, 0.1) 100%);
+}
+
+.stat-item.incorrect .stat-icon {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+    color: white;
+}
+
+.stat-item.time {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(79, 70, 229, 0.1) 100%);
+}
+
+.stat-item.time .stat-icon {
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    color: white;
+}
+
+.stat-details {
+    text-align: left;
+    position: relative;
+}
+
+.stat-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1e293b;
+    line-height: 1;
+    margin-bottom: 0.25rem;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.stat-percent {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    margin-top: 0.25rem;
+}
+
+.stat-extra {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    margin-top: 0.25rem;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes badge-pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.2);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(0, 0, 0, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+    }
+}
+
+@media (max-width: 768px) {
+    .result-content {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .result-stats {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .stat-item {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+.option-item {
+    border: 2px solid #dee2e6;
+    transition: all 0.2s ease;
+}
+
+.option-marker {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.correct-answer {
+    border-color: var(--bs-success);
+    background-color: rgba(var(--bs-success-rgb), 0.1);
+}
+
+.wrong-answer {
+    border-color: var(--bs-danger);
+    background-color: rgba(var(--bs-danger-rgb), 0.1);
+}
+
+.explanation-content {
+    transition: opacity 0.3s ease;
+}
+
+.question-section {
+    border-left: 4px solid var(--bs-primary);
+}
+
+#explanationLoader {
+    transition: opacity 0.3s ease;
+}
+
+.loader-brain {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 0.7;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}</style>
+
+<script>
+// Store questions data for JavaScript access
+const questions = {{ questions|tojson|safe }};
+
+window.addEventListener('DOMContentLoaded', function() {
+    var progress = document.querySelector('.score-circle-progress');
+    var userScore = Number('{{ score|default(0) }}');
+    if (progress) {
+        var rotation = (userScore / 100) * 360;
+        progress.style.transform = 'rotate(' + rotation + 'deg)';
+    }
+});
+</script>
+</style>
+
+<script>
+function showDetailedExplanation(questionIndex) {
+    const modal = new bootstrap.Modal(document.getElementById('explanationModal'));
+    const contentDiv = document.querySelector('.explanation-content');
+    const loaderDiv = document.getElementById('explanationLoader');
+    const questionSection = document.querySelector('.question-section');
+    
+    // Get question data from the existing DOM
+    const questionCard = document.querySelectorAll('.card.mb-4.shadow-sm')[questionIndex];
+    if (!questionCard) {
+        contentDiv.innerHTML = `
+            <div class="alert alert-danger">
+                <i class="fas fa-exclamation-circle me-2"></i>
+                Question data not found. Please refresh the page and try again.
+            </div>
+        `;
+        return;
+    }
+    
+    // Extract question data from the DOM
+    const questionText = questionCard.querySelector('.card-title').textContent;
+    const options = Array.from(questionCard.querySelectorAll('.option-item')).map(option => ({
+        text: option.querySelector('.flex-grow-1').textContent,
+        isCorrect: option.classList.contains('correct-answer'),
+        isUserAnswer: option.classList.contains('wrong-answer')
+    }));
+    
+    // Update question section
+    const modalQuestionText = questionSection.querySelector('.question-text');
+    const optionsDisplay = questionSection.querySelector('.options-display');
+    
+    modalQuestionText.textContent = questionText;
+    
+    // Display options with correct/wrong indicators
+    const optionsHtml = options.map((option, idx) => `
+        <div class="option-item p-2 mb-2 rounded ${option.isCorrect ? 'correct-answer' : option.isUserAnswer ? 'wrong-answer' : ''}">
+            <div class="d-flex align-items-center">
+                <div class="option-marker me-2">${String.fromCharCode(65 + idx)}</div>
+                <div class="flex-grow-1">${option.text}</div>
+                ${option.isCorrect ? 
+                    '<div class="ms-2"><i class="fas fa-check text-success"></i></div>' : 
+                    option.isUserAnswer ? 
+                    '<div class="ms-2"><i class="fas fa-times text-danger"></i></div>' : ''}
+            </div>
+        </div>
+    `).join('');
+    
+    optionsDisplay.innerHTML = optionsHtml;
+    
+    // Show loading animation
+    contentDiv.innerHTML = '';
+    loaderDiv.classList.remove('d-none');
+    
+    modal.show();
+    
+    // Fetch detailed explanation
+    fetch(`/get_detailed_explanation/${questionIndex}`)
+        .then(response => response.json())
+        .then(data => {
+            // Hide loader with fade out
+            loaderDiv.style.opacity = '0';
+            setTimeout(() => {
+                loaderDiv.classList.add('d-none');
+                loaderDiv.style.opacity = '1';
+                
+                // Show explanation with fade in
+                contentDiv.style.opacity = '0';
+                contentDiv.innerHTML = data.explanation;
+                setTimeout(() => {
+                    contentDiv.style.opacity = '1';
+                }, 50);
+            }, 300);
+        })
+        .catch(error => {
+            loaderDiv.classList.add('d-none');
+            contentDiv.innerHTML = `
+                <div class="alert alert-danger">
+                    <i class="fas fa-exclamation-circle me-2"></i>
+                    Failed to load explanation. Please try again.
+                </div>
+            `;
+        });
+}
+
+// Initialize tooltips
+document.addEventListener('DOMContentLoaded', function() {
+    var tooltips = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+    tooltips.map(function(tooltip) {
+        return new bootstrap.Tooltip(tooltip);
+    });
+});
+</script>
+{% endblock %}

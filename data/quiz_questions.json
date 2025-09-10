@@ -1,0 +1,1658 @@
+[
+  {
+    "question": "What is the angle of reflection if the angle of incidence is 36°?",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "36°",
+    "options": ["72°", "18°", "0°"]
+  },
+  {
+    "question": "Which law states that the angle of incidence equals the angle of reflection?",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "First law of reflection",
+    "options": ["Snell's law", "Law of refraction", "Second law of motion"]
+  },
+  {
+    "question": "The incident ray, reflected ray and the normal at the point of incidence all lie in:",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Same plane",
+    "options": ["Different planes", "No plane", "Parallel planes"]
+  },
+  {
+    "question": "Image formed by a plane mirror is always:",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Virtual and erect",
+    "options": ["Real and inverted", "Virtual and inverted", "Real and erect"]
+  },
+  {
+    "question": "What causes lateral inversion in mirror images?",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Reflection from a plane mirror",
+    "options": ["Refraction", "Diffraction", "Absorption"]
+  },
+  {
+    "question": "A highly polished surface like a mirror reflects:",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Most of the incident light",
+    "options": ["No light", "Only some light", "All incident light"]
+  },
+  {
+    "question": "A small opaque object in the path of light casts a:",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Sharp shadow",
+    "options": ["No shadow", "Faint shadow", "Colored shadow"]
+  },
+  {
+    "question": "Which one is the correct sequence in reflection from a mirror?",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Incident ray → Normal → Reflected ray",
+    "options": ["Normal → Incident ray → Reflected ray", "Reflected ray → Normal → Incident ray", "Normal → Reflected ray → Incident ray"]
+  },
+  {
+    "question": "The image formed by a plane mirror is as far behind the mirror as:",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "The object is in front of it",
+    "options": ["Half the object's distance", "Twice the object's distance", "At the focal point"]
+  },
+  {
+    "question": "In a dark room, objects are not visible because:",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "No light to reflect to our eyes",
+    "options": ["No refraction", "No absorption", "Strong shadows"]
+  },
+  {
+    "question": "Which device uses multiple reflections for viewing inside a body?",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Endoscope",
+    "options": ["Microscope", "Telescope", "Spectrometer"]
+  },
+  {
+    "question": "On increasing the angle of incidence on a plane mirror, what happens to the angle of reflection?",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "It increases equally",
+    "options": ["It decreases", "Remains same", "Reduces to zero"]
+  },
+  {
+    "question": "Which phenomenon does NOT involve reflection?",
+    "subtopic": "Reflection",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Rainbow formation",
+    "options": ["Image in mirror", "Seeing objects in daylight", "Rearview mirror vision"]
+  },
+  {
+    "question": "Refraction of light happens because:",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Light changes speed in different media",
+    "options": ["Light gets absorbed", "Light reflects", "Light splits"]
+  },
+  {
+    "question": "When light enters glass from air, it bends:",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Towards the normal",
+    "options": ["Away from the normal", "Does not bend", "Back to air"]
+  },
+  {
+    "question": "In refraction, the incident ray, refracted ray, and normal all lie in:",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Same plane",
+    "options": ["Different planes", "Parallel planes", "Random planes"]
+  },
+  {
+    "question": "Snell's law relates:",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Angle of incidence and angle of refraction",
+    "options": ["Angle of reflection and angle of incidence", "Intensity of light", "Reflection and refraction angle"]
+  },
+  {
+    "question": "The refractive index of diamond is:",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "2.42",
+    "options": ["1.31", "1.52", "1.33"]
+  },
+  {
+    "question": "A pencil appears bent when placed in water due to:",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Refraction of light",
+    "options": ["Reflection", "Absorption", "Scattering"]
+  },
+  {
+    "question": "The speed of light is highest in:",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Vacuum",
+    "options": ["Water", "Glass", "Diamond"]
+  },
+  {
+    "question": "When light passes from a denser to a rarer medium, it:",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Bends away from the normal",
+    "options": ["Bends towards the normal", "Does not bend", "Reflects"]
+  },
+  {
+    "question": "Letters seen through a glass slab appear raised. This is due to:",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Refraction",
+    "options": ["Reflection", "Diffraction", "Interference"]
+  },
+  {
+    "question": "Which physical quantity is not linked to refractive index?",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Frequency of light",
+    "options": ["Speed of light", "Angle of refraction", "Speed in the medium"]
+  },
+  {
+    "question": "If the refractive index of water is 1.33, what happens to light speed as it enters water?",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "It decreases",
+    "options": ["Remains same", "Increases", "Increases then decreases"]
+  },
+  {
+    "question": "A coin at the bottom of a water bucket appears raised due to:",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Refraction",
+    "options": ["Reflection", "Diffraction", "Polarisation"]
+  },
+  {
+    "question": "When light passes through a rectangular glass slab, the emergent ray is:",
+    "subtopic": "Refraction",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Parallel to the incident ray",
+    "options": ["Bends towards normal", "Bends away", "Perpendicular to incident"]
+  },
+  {
+    "question": "A concave mirror's reflecting surface curves:",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Inwards",
+    "options": ["Outwards", "Flat", "Irregularly"]
+  },
+  {
+    "question": "The radius of curvature (R) of a spherical mirror is related to its focal length (f) by:",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "R = 2f",
+    "options": ["R = f", "R = f/2", "R = 3f"]
+  },
+  {
+    "question": "The point on the surface of a mirror which is the centre is called:",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Pole (P)",
+    "options": ["Focus (F)", "Centre of curvature (C)", "Vertex"]
+  },
+  {
+    "question": "Convex mirrors are preferred in vehicles because:",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "They give a wider field of view",
+    "options": ["Magnify image", "Form real images", "Do not form image"]
+  },
+  {
+    "question": "Which mirror gives an enlarged and erect image when the object is between pole and focus?",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Concave mirror",
+    "options": ["Convex mirror", "Plane mirror", "None"]
+  },
+  {
+    "question": "Images formed behind a convex mirror are always:",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Virtual and erect",
+    "options": ["Real and inverted", "Magnified", "Enlarged"]
+  },
+  {
+    "question": "The principal axis of a spherical mirror is the line passing through which two points?",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Pole and centre of curvature",
+    "options": ["Focus and pole", "Focus and centre", "Pole and focus"]
+  },
+  {
+    "question": "For a concave mirror, if the object is at the centre of curvature, the size of the image is:",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Same as object",
+    "options": ["Magnified", "Diminished", "No image"]
+  },
+  {
+    "question": "Mirror formula is given by:",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "1/v + 1/u = 1/f",
+    "options": ["v + u = f", "1/v - 1/u = f", "v/u = f"]
+  },
+  {
+    "question": "Magnification in mirrors is given by:",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Height of image / height of object",
+    "options": ["Image distance / object distance", "Focal length / object height", "None"]
+  },
+  {
+    "question": "Which mirror is used in torches and headlights?",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Concave mirror",
+    "options": ["Convex mirror", "Plane mirror", "Parabolic mirror"]
+  },
+  {
+    "question": "If the radius of curvature is 30 cm, what is the focal length?",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "15 cm",
+    "options": ["30 cm", "10 cm", "20 cm"]
+  },
+  {
+    "question": "A dentist uses which type of mirror to see larger images of teeth?",
+    "subtopic": "Mirrors",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Concave mirror",
+    "options": ["Convex mirror", "Plane mirror", "Spherical lens"]
+  },
+  {
+    "question": "A lens thicker in the middle than at the edges is called:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Convex lens",
+    "options": ["Concave lens", "Cylindrical lens", "Prism"]
+  },
+  {
+    "question": "Which lens diverges parallel rays of light?",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Concave lens",
+    "options": ["Convex lens", "Prism", "Glass slab"]
+  },
+  {
+    "question": "The central point of a lens through which a ray passes undeviated is:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Optical centre",
+    "options": ["Focus", "Pole", "Centre of curvature"]
+  },
+  {
+    "question": "The lens formula is:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "1/v - 1/u = 1/f",
+    "options": ["v - u = f", "1/v + 1/u = 1/f", "v + u = f"]
+  },
+  {
+    "question": "Magnification by a lens is also given by:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "v/u",
+    "options": ["u/v", "h'/h", "h/h'"]
+  },
+  {
+    "question": "The SI unit of power of a lens is:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "Dioptre",
+    "options": ["Watt", "Meter", "Joule"]
+  },
+  {
+    "question": "The focal length of a lens of power 2D is:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Easy",
+    "correct_answer": "0.5 m",
+    "options": ["2 m", "-0.5 m", "5 m"]
+  },
+  {
+    "question": "A lens with negative focal length is:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Concave lens",
+    "options": ["Convex lens", "Prism", "Spherical mirror"]
+  },
+  {
+    "question": "For reading small letters, the best lens is:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Convex lens of short focal length",
+    "options": ["Concave lens", "Plane lens", "Convex lens, long focal length"]
+  },
+  {
+    "question": "A lens always giving a virtual, erect, diminished image is:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Concave lens",
+    "options": ["Convex lens", "Bifocal lens", "Prism"]
+  },
+  {
+    "question": "When an object is placed at 2F of a convex lens, the image size is:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Equal to object size",
+    "options": ["Magnified", "Reduced", "No image"]
+  },
+  {
+    "question": "Combination of two lenses of +2D and -1D, the net power is:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "1 D",
+    "options": ["3 D", "-1 D", "0 D"]
+  },
+  {
+    "question": "A converging lens in camera is used to:",
+    "subtopic": "Lenses",
+    "chapter": "Light - Reflection and Refraction",
+    "difficulty": "Medium",
+    "correct_answer": "Form sharp image",
+    "options": ["Magnify image", "Invert image", "Split white light"]
+  },
+  {
+    "question": "What is the transparent front part of the eye called?",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Cornea",
+    "options": ["Retina", "Iris", "Lens"]
+  },
+  {
+    "question": "The diameter of the human eyeball is approximately:",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "2.3 cm",
+    "options": ["3.2 cm", "1.5 cm", "4.0 cm"]
+  },
+  {
+    "question": "Which part of the eye regulates the amount of light entering?",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Pupil",
+    "options": ["Cornea", "Retina", "Optic nerve"]
+  },
+  {
+    "question": "Which structure is a muscular diaphragm behind the cornea?",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Iris",
+    "options": ["Lens", "Retina", "Pupil"]
+  },
+  {
+    "question": "The retina contains thousands of:",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Light-sensitive cells",
+    "options": ["Blood vessels", "Muscles", "Pigments"]
+  },
+  {
+    "question": "The eye lens forms an image of the object at which part of the eye?",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Retina",
+    "options": ["Cornea", "Iris", "Pupil"]
+  },
+  {
+    "question": "The function of the optic nerve is to:",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Carry electrical signals to the brain",
+    "options": ["Regulate light", "Adjust lens curvature", "Focus light"]
+  },
+  {
+    "question": "What is the function of the ciliary muscles?",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Change the curvature of the lens",
+    "options": ["Control pupil", "Activate photoreceptors", "Move eyeball"]
+  },
+  {
+    "question": "Which part of the eye is compared with the lens in a camera?",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Crystalline lens",
+    "options": ["Retina", "Cornea", "Optic nerve"]
+  },
+  {
+    "question": "The fluid between the lens and retina is called:",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Vitreous humour",
+    "options": ["Aqueous humour", "Blood", "Plasma"]
+  },
+  {
+    "question": "Which part helps in fine adjustment of the focal length?",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Crystalline lens",
+    "options": ["Cornea", "Retina", "Sclera"]
+  },
+  {
+    "question": "What causes cataract in old age?",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Crystalline lens becomes cloudy",
+    "options": ["Retina damage", "Cornea hardens", "Pupil shrinks"]
+  },
+  {
+    "question": "How are signals generated in the retina conveyed to the brain?",
+    "subtopic": "Eye Structure",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Via optic nerve",
+    "options": ["Pupil", "Sclera", "Iris"]
+  },
+  {
+    "question": "Myopia is also called:",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Near-sightedness",
+    "options": ["Far-sightedness", "Presbyopia", "Astigmatism"]
+  },
+  {
+    "question": "Which lens is used to correct myopia?",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Concave lens",
+    "options": ["Convex lens", "Bifocal lens", "Cylindrical lens"]
+  },
+  {
+    "question": "Hypermetropia is also called:",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Far-sightedness",
+    "options": ["Near-sightedness", "Astigmatism", "Presbyopia"]
+  },
+  {
+    "question": "Eye-glasses with which lens are used for hypermetropia?",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Convex lens",
+    "options": ["Concave lens", "Bifocal lens", "Spherical lens"]
+  },
+  {
+    "question": "The near point of a normal eye is about:",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "25 cm",
+    "options": ["2.5 m", "25 m", "2.5 cm"]
+  },
+  {
+    "question": "Presbyopia arises because of:",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Weakening of ciliary muscles",
+    "options": ["Long eyeball", "Short eyeball", "Curved cornea"]
+  },
+  {
+    "question": "Which defect can be corrected by bifocal lenses?",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Both myopia and hypermetropia together",
+    "options": ["Myopia alone", "Hypermetropia alone", "Astigmatism"]
+  },
+  {
+    "question": "A person with myopia cannot see:",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Distant objects clearly",
+    "options": ["Nearby objects clearly", "Colours", "Shapes"]
+  },
+  {
+    "question": "Hypermetropia occurs when the focal length of the eye lens is:",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Too long",
+    "options": ["Too short", "Normal", "Constant"]
+  },
+  {
+    "question": "In myopic eye, the image is formed:",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "In front of retina",
+    "options": ["On retina", "Behind retina", "On cornea"]
+  },
+  {
+    "question": "Which defect usually recedes the near point far away in elderly?",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Presbyopia",
+    "options": ["Myopia", "Astigmatism", "Colour blindness"]
+  },
+  {
+    "question": "A corrective lens of power -2D is for:",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Myopia",
+    "options": ["Hypermetropia", "Presbyopia", "Cataract"]
+  },
+  {
+    "question": "What is the far point of a normal human eye?",
+    "subtopic": "Vision Defects",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Infinity",
+    "options": ["1 m", "25 cm", "2.5 m"]
+  },
+  {
+    "question": "Splitting of white light into its component colours is called:",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Dispersion",
+    "options": ["Refraction", "Scattering", "Reflection"]
+  },
+  {
+    "question": "What is the shape of a glass prism?",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Triangular",
+    "options": ["Rectangular", "Circular", "Square"]
+  },
+  {
+    "question": "Which colour bends the most in dispersion through a prism?",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Violet",
+    "options": ["Red", "Green", "Blue"]
+  },
+  {
+    "question": "The band of colours formed due to dispersion is called:",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Spectrum",
+    "options": ["Ray", "Beam", "Halo"]
+  },
+  {
+    "question": "What is the acronym for the sequence of rainbow colours?",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "VIBGYOR",
+    "options": ["ROYGBIV", "BROYGBI", "RGBYVIO"]
+  },
+  {
+    "question": "Rainbow forms due to:",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Dispersion, refraction, and internal reflection",
+    "options": ["Diffraction", "Absorption", "Scattering only"]
+  },
+  {
+    "question": "In a spectrum, which colour is at the top (least bent)?",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Red",
+    "options": ["Violet", "Green", "Blue"]
+  },
+  {
+    "question": "Rainbow is always formed in the sky:",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Opposite direction to Sun",
+    "options": ["Towards Sun", "Above Sun", "Beside Sun"]
+  },
+  {
+    "question": "Splitting of sunlight through water droplets causes:",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Rainbow",
+    "options": ["Twinkling", "Scattering", "Refraction"]
+  },
+  {
+    "question": "Angle between the emergent ray and incident ray in a prism is called:",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Angle of deviation",
+    "options": ["Angle of incidence", "Angle of refraction", "Angle of dispersion"]
+  },
+  {
+    "question": "In Newton's experiment, what recombined the spectrum into white light?",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Another identical prism (inverted)",
+    "options": ["A mirror", "A lens", "A coloured filter"]
+  },
+  {
+    "question": "Which phenomenon explains sun's white light giving seven colours in rainbow?",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Dispersion",
+    "options": ["Refraction", "Scattering", "Absorption"]
+  },
+  {
+    "question": "A spectrum of sunlight contains:",
+    "subtopic": "Dispersion",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Seven colours",
+    "options": ["Four colours", "Two colours", "Eight colours"]
+  },
+  {
+    "question": "Scattering of light by colloidal particles is called:",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Tyndall effect",
+    "options": ["Refraction", "Dispersion", "Reflection"]
+  },
+  {
+    "question": "The blue colour of sky is due to:",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Scattering of shorter wavelengths",
+    "options": ["Absorption", "Reflection", "Diffraction"]
+  },
+  {
+    "question": "Red light is used in danger signals because:",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "It is least scattered by atmosphere",
+    "options": ["It is most scattered", "It is bright", "Short wavelength"]
+  },
+  {
+    "question": "Which type of particles scatter blue light strongly?",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Very fine particles (smaller than wavelength)",
+    "options": ["Large dust particles", "Water droplets", "Smoke"]
+  },
+  {
+    "question": "Why does the sky appear dark to astronauts?",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Absence of atmospheric scattering",
+    "options": ["Strong absorption", "All light scattered", "High altitude absorption"]
+  },
+  {
+    "question": "Which effect makes the path of a beam visible in a smoke-filled room?",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Tyndall effect",
+    "options": ["Reflection", "Absorption", "Diffusion"]
+  },
+  {
+    "question": "At sunrise and sunset, the sun appears red because:",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Blue light is scattered away",
+    "options": ["Red light is scattered more", "No scattering", "Absorption of blue light"]
+  },
+  {
+    "question": "Scattering of light depends on:",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Particle size and wavelength",
+    "options": ["Colour", "Lens size", "Intensity"]
+  },
+  {
+    "question": "The sky would appear _____ if there was no atmosphere.",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Dark",
+    "options": ["Blue", "Red", "Grey"]
+  },
+  {
+    "question": "What phenomenon is observed when sunlight passes through a dense forest canopy?",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Scattering by water droplets",
+    "options": ["Refraction", "Absorption", "Reflection"]
+  },
+  {
+    "question": "Which colour has the longest wavelength in visible spectrum?",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Red",
+    "options": ["Blue", "Green", "Violet"]
+  },
+  {
+    "question": "Why are 'danger' signals visible from far?",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Medium",
+    "correct_answer": "Red light gets least scattered",
+    "options": ["Red light gets absorbed", "Red light is most intense", "Blue light is stronger"]
+  },
+  {
+    "question": "Sunset appears red because:",
+    "subtopic": "Scattering",
+    "chapter": "The Human Eye and the Colourful World",
+    "difficulty": "Easy",
+    "correct_answer": "Blue is scattered, red reaches observer",
+    "options": ["Red is reflected", "Red wavelength short", "Blue absorbed"]
+  },
+  {
+    "question": "What is the Ohm's Law formula?",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "V = IR",
+    "options": ["I = VR", "R = IV", "V = I + R"]
+  },
+  {
+    "question": "The SI unit of resistance is:",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Ohm (Ω)",
+    "options": ["Ampere", "Coulomb", "Watt"]
+  },
+  {
+    "question": "If current increases through a resistor, the voltage across it:",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Increases",
+    "options": ["Decreases", "Remains constant", "Becomes zero"]
+  },
+  {
+    "question": "Resistance of a conductor depends on:",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Length, area, material, temperature",
+    "options": ["Current only", "Voltage only", "Shape only"]
+  },
+  {
+    "question": "For a fixed resistance, if voltage doubles, current:",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Doubles",
+    "options": ["Halves", "Quadruples", "Remains same"]
+  },
+  {
+    "question": "Which quantity is not related by Ohm's Law?",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Power",
+    "options": ["Voltage", "Current", "Resistance"]
+  },
+  {
+    "question": "If resistance is 20 Ω, current is 0.5 A, what is voltage?",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "10 V",
+    "options": ["40 V", "0.025 V", "4 V"]
+  },
+  {
+    "question": "In Ohm's Law, resistance is constant if:",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Temperature does not change",
+    "options": ["Voltage changes", "Current changes", "Shape changes"]
+  },
+  {
+    "question": "Which has higher resistance: thin wire or thick wire of same material?",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Thin wire",
+    "options": ["Thick wire", "Both same", "Depends on length"]
+  },
+  {
+    "question": "If a wire's length doubles (area constant), resistance:",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Doubles",
+    "options": ["Halves", "Quadruples", "One-fourth"]
+  },
+  {
+    "question": "Resistivity depends on:",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Material only",
+    "options": ["Length", "Area", "Current"]
+  },
+  {
+    "question": "Which is the best conductor: Silver, Copper, or Iron?",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Silver",
+    "options": ["Copper", "Iron", "Nickel"]
+  },
+  {
+    "question": "If V = 30 V and R = 6 Ω, I = ?",
+    "subtopic": "Ohm's Law",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "5 A",
+    "options": ["0.2 A", "0.5 A", "36 A"]
+  },
+  {
+    "question": "An ammeter is always connected:",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "In series",
+    "options": ["In parallel", "In both", "None"]
+  },
+  {
+    "question": "A voltmeter is always connected:",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "In parallel",
+    "options": ["In series", "In both", "None"]
+  },
+  {
+    "question": "In series circuit, total resistance is:",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Sum of all resistances",
+    "options": ["Product of all", "Lowest resistance", "Average resistance"]
+  },
+  {
+    "question": "In parallel circuit, total resistance is:",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Less than the smallest resistance",
+    "options": ["Greater than largest resistance", "Sum of all", "Equal to smallest resistance"]
+  },
+  {
+    "question": "In series circuit, current through each resistor is:",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Same",
+    "options": ["Different", "Depends on resistor", "Sum of currents"]
+  },
+  {
+    "question": "In parallel circuit, voltage across each branch is:",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Same",
+    "options": ["Different", "Depends on current", "Zero"]
+  },
+  {
+    "question": "What happens if one device fails in series circuit?",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Circuit is broken, all stop",
+    "options": ["No effect", "Current increases", "Devices work as usual"]
+  },
+  {
+    "question": "A schematic diagram uses:",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Symbols for components",
+    "options": ["Pictures", "Values only", "Only wires"]
+  },
+  {
+    "question": "If three resistors are connected in parallel, total current is:",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Sum of branch currents",
+    "options": ["Sum of voltages", "Smallest current", "Largest current"]
+  },
+  {
+    "question": "Which arrangement is best for household wiring?",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Parallel",
+    "options": ["Series", "Both", "None"]
+  },
+  {
+    "question": "In parallel, current divides according to:",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Resistance of branches",
+    "options": ["Voltage only", "Area of wire", "Power consumption"]
+  },
+  {
+    "question": "Which will cause more bulbs to glow brighter?",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Parallel connection",
+    "options": ["Series connection", "Both same", "Depends on battery"]
+  },
+  {
+    "question": "If ammeter is wrongly connected in parallel, what happens?",
+    "subtopic": "Circuits",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "May get damaged",
+    "options": ["No effect", "Current increases", "Circuit is safe"]
+  },
+  {
+    "question": "Formula for electrical power is:",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "P = VI",
+    "options": ["P = V/I", "P = IR", "P = V + I"]
+  },
+  {
+    "question": "The SI unit of power is:",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Watt (W)",
+    "options": ["Ampere", "Volt", "Joule"]
+  },
+  {
+    "question": "Joule's law of heating states that heat produced is proportional to:",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "I²Rt",
+    "options": ["VRt", "R²It", "VIt"]
+  },
+  {
+    "question": "An electric iron rated 220 V, 440 W draws current:",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "2 A",
+    "options": ["1 A", "10 A", "220 A"]
+  },
+  {
+    "question": "Commercial unit of electrical energy is:",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "kWh (kilowatt hour)",
+    "options": ["Watt", "Ampere hour", "Joule"]
+  },
+  {
+    "question": "Which quantity is energy consumed per unit time?",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Power",
+    "options": ["Current", "Voltage", "Resistance"]
+  },
+  {
+    "question": "Heat produced in a resistor for a given current depends on:",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Resistance and time",
+    "options": ["Voltage only", "Area only", "Length only"]
+  },
+  {
+    "question": "Which formula gives maximum heat for fixed voltage?",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "H = V²t/R",
+    "options": ["H = IRt", "H = VIt", "H = I²R"]
+  },
+  {
+    "question": "Most power is dissipated when:",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Current and voltage are maximum",
+    "options": ["Resistance maximum", "Area maximum", "Length maximum"]
+  },
+  {
+    "question": "Fuse wire melts due to:",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Overheating by excess current",
+    "options": ["Low voltage", "Zero current", "High resistance"]
+  },
+  {
+    "question": "Tungsten is used for bulb filaments because:",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "High melting point",
+    "options": ["Low cost", "Shiny surface", "High resistivity"]
+  },
+  {
+    "question": "Power consumed by device at 2A current, 220V is:",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "440 W",
+    "options": ["110 W", "220 W", "22 W"]
+  },
+  {
+    "question": "Heating effect in electric iron is mainly due to:",
+    "subtopic": "Power",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Joule's heating",
+    "options": ["Friction", "Radiation", "Magnetic effect"]
+  },
+  {
+    "question": "Electric fuse works on the principle of:",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Heating effect of current",
+    "options": ["Magnetic effect", "Chemical effect", "Splitting effect"]
+  },
+  {
+    "question": "Fuse is connected in:",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Series",
+    "options": ["Parallel", "Both", "None"]
+  },
+  {
+    "question": "Which metal is commonly used for household fuse wire?",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Lead or copper",
+    "options": ["Gold", "Iron", "Silver"]
+  },
+  {
+    "question": "Safety device to protect appliances from excess current is:",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Fuse",
+    "options": ["Ammeter", "Voltmeter", "Transformer"]
+  },
+  {
+    "question": "Earthing is important because it:",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Prevents electric shocks",
+    "options": ["Saves electricity", "Reduces voltage", "Increases power"]
+  },
+  {
+    "question": "In household wiring, the colour code for earth wire is:",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Green",
+    "options": ["Red", "Black", "Yellow"]
+  },
+  {
+    "question": "A fuse wire should have:",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Low melting point",
+    "options": ["High melting point", "High resistance", "Shiny surface"]
+  },
+  {
+    "question": "What will happen if earth wire is not connected?",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Risk of electric shock",
+    "options": ["No effect", "Increase in current", "Faster devices"]
+  },
+  {
+    "question": "Why is household wiring done in parallel?",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "So each device gets full voltage",
+    "options": ["For safety", "To reduce cost", "So each device has same current"]
+  },
+  {
+    "question": "A fuse rated 5A will:",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Easy",
+    "correct_answer": "Melt if current exceeds 5A",
+    "options": ["Protect against high voltage", "Work as switch", "Increase resistance"]
+  },
+  {
+    "question": "Thick wires for transmission are used because:",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Less resistance, less heating",
+    "options": ["More resistance", "More heating", "Less voltage drop"]
+  },
+  {
+    "question": "Which is not an application of electric safety devices?",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Increase energy use",
+    "options": ["Prevent fire", "Protect appliances", "Reduce electric shock"]
+  },
+  {
+    "question": "Why are aluminium and copper used for transmission wires?",
+    "subtopic": "Electrical Safety",
+    "chapter": "Electricity",
+    "difficulty": "Medium",
+    "correct_answer": "Low resistivity and good conductivity",
+    "options": ["High melting point", "Easy to insulate", "Heavy weight"]
+  },
+  {
+    "question": "Magnetic field lines around a bar magnet emerge from the _______ pole and merge at the _______ pole.",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "North, south",
+    "options": ["South, north", "East, west", "West, east"]
+  },
+  {
+    "question": "Field lines inside a bar magnet move from:",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "South to north",
+    "options": ["North to south", "East to west", "South to east"]
+  },
+  {
+    "question": "Which instrument uses a small bar magnet to show magnetic fields?",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Compass needle",
+    "options": ["Galvanometer", "Voltmeter", "Electrometer"]
+  },
+  {
+    "question": "The strength of the magnetic field is indicated by:",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Closeness of field lines",
+    "options": ["Length of field lines", "Colour of field lines", "Direction of field lines"]
+  },
+  {
+    "question": "No two magnetic field lines ever:",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Cross each other",
+    "options": ["Merge", "Are straight", "Bend"]
+  },
+  {
+    "question": "Magnetic field lines around a straight current-carrying wire are:",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Concentric circles",
+    "options": ["Parallel lines", "Radial lines", "Straight lines"]
+  },
+  {
+    "question": "What rule determines the direction of magnetic field around a wire?",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Right-hand thumb rule",
+    "options": ["Fleming's left-hand rule", "Snell's law", "Ampere's law"]
+  },
+  {
+    "question": "Increasing the current through a wire _____ the strength of its magnetic field.",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Increases",
+    "options": ["Decreases", "Does not change", "Reverses"]
+  },
+  {
+    "question": "The magnetic field produced by a solenoid is similar to:",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Bar magnet",
+    "options": ["Straight wire", "Electric bulb", "Battery"]
+  },
+  {
+    "question": "Inside a long solenoid, the magnetic field is:",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Uniform",
+    "options": ["Zero", "Non-uniform", "Radial"]
+  },
+  {
+    "question": "What effect does moving a compass away from a current-carrying wire have?",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Deflection decreases",
+    "options": ["Deflection increases", "Direction reverses", "No effect"]
+  },
+  {
+    "question": "At the centre of a circular loop carrying current, the magnetic field lines are:",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Almost straight",
+    "options": ["Highly curved", "Zero", "Radial"]
+  },
+  {
+    "question": "What is the shape of magnetic field lines produced by a circular coil?",
+    "subtopic": "Magnetic Field",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Concentric circles outside, straight inside",
+    "options": ["Straight", "Only circles", "Parallel lines"]
+  },
+  {
+    "question": "A soft iron core wrapped with copper wire behaves as:",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Electromagnet",
+    "options": ["Bar magnet", "Capacitor", "Transformer"]
+  },
+  {
+    "question": "Which device converts electrical energy into mechanical energy?",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Electric motor",
+    "options": ["Generator", "Electromagnet", "Stabilizer"]
+  },
+  {
+    "question": "Electromagnets are widely used in:",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Electric bells, cranes",
+    "options": ["Bulbs", "Solar panels", "Heaters"]
+  },
+  {
+    "question": "Which rule is used to determine force direction on a current-carrying conductor in magnetic field?",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Fleming's left-hand rule",
+    "options": ["Right-hand thumb rule", "Ampere's law", "Lenz's law"]
+  },
+  {
+    "question": "Increasing current in a solenoid increases what property?",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Magnetic field strength",
+    "options": ["Length", "Temperature", "Resistance"]
+  },
+  {
+    "question": "What property must the core of an electromagnet have?",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "High permeability, soft iron",
+    "options": ["High resistance", "Plastic", "Copper"]
+  },
+  {
+    "question": "Electromagnets can be switched ON and OFF by:",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Controlling electric current",
+    "options": ["Changing poles", "Heating coil", "Using a fuse"]
+  },
+  {
+    "question": "In an electric motor, rotation direction can be reversed by:",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Reversing current or magnetic field",
+    "options": ["Changing fuse", "Increasing length", "Removing brushes"]
+  },
+  {
+    "question": "Which part of a motor reverses current direction in coil every half turn?",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Commutator",
+    "options": ["Brush", "Armature", "Core"]
+  },
+  {
+    "question": "The magnetic field at centre of a coil increases if we:",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Increase number of turns or current",
+    "options": ["Use copper core", "Heat the wire", "Decrease number of turns"]
+  },
+  {
+    "question": "Which part moves in an electric motor?",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Armature/coil",
+    "options": ["Brushes", "Commutator", "Core"]
+  },
+  {
+    "question": "Which device operates using Fleming's left-hand rule?",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Electric motor",
+    "options": ["Transformer", "Electrolytic cell", "Solar panel"]
+  },
+  {
+    "question": "Electromagnets are useful because:",
+    "subtopic": "Electromagnetism",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Their strength is controllable",
+    "options": ["Permanent", "Lightweight", "Always warm"]
+  },
+  {
+    "question": "Which device converts mechanical energy into electrical energy?",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Generator",
+    "options": ["Motor", "Transformer", "Electromagnet"]
+  },
+  {
+    "question": "The generation of current by changing magnetic flux is called:",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Electromagnetic induction",
+    "options": ["Electromagnetism", "Resonance", "Electrolysis"]
+  },
+  {
+    "question": "A device that produces an alternating current is called:",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "AC generator",
+    "options": ["DC generator", "Transformer", "Battery"]
+  },
+  {
+    "question": "Which type of generator uses a slip ring?",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "AC generator",
+    "options": ["DC generator", "Transformer", "Motor"]
+  },
+  {
+    "question": "Electromagnetic induction depends on:",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Change in magnetic field",
+    "options": ["Strength of current", "Temperature", "Core type"]
+  },
+  {
+    "question": "What part of a DC generator provides unidirectional current?",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Split ring commutator",
+    "options": ["Slip ring", "Armature", "Brush"]
+  },
+  {
+    "question": "An electric current induced by moving a coil in a magnetic field is:",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Induced current",
+    "options": ["Steady current", "Reverse current", "No current"]
+  },
+  {
+    "question": "Faraday's law describes:",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Electromagnetic induction",
+    "options": ["Electromagnetism", "Motional resistance", "Ohm's Law"]
+  },
+  {
+    "question": "Alternating current direction changes:",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Periodically",
+    "options": ["Never", "Every second", "Only once"]
+  },
+  {
+    "question": "A moving magnet near a coil produces:",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Current in coil due to induction",
+    "options": ["Heating", "Sound", "Light"]
+  },
+  {
+    "question": "Which generator is used for battery charging?",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "DC generator",
+    "options": ["AC generator", "Auto-transformer", "Motor"]
+  },
+  {
+    "question": "Which law predicts direction of induced current?",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Lenz's law",
+    "options": ["Faraday's law", "Fleming's left-hand rule", "Right-hand thumb rule"]
+  },
+  {
+    "question": "Current produced in a closed circuit by a changing magnetic field:",
+    "subtopic": "Generators",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Induced current",
+    "options": ["Direct current", "Alternating current", "Eddy current"]
+  },
+  {
+    "question": "A transformer operates only with:",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Alternating current",
+    "options": ["Direct current", "Either AC or DC", "Battery"]
+  },
+  {
+    "question": "Which core is used in transformers?",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Soft iron core",
+    "options": ["Copper", "Plastic", "Aluminium"]
+  },
+  {
+    "question": "Step-up transformer increases:",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Voltage",
+    "options": ["Current", "Resistance", "Power"]
+  },
+  {
+    "question": "Step-down transformer decreases:",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Voltage",
+    "options": ["Current", "Frequency", "Power"]
+  },
+  {
+    "question": "The voltage ratio in a transformer depends on:",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Number of turns in coils",
+    "options": ["Core thickness", "Wire length", "Temperature"]
+  },
+  {
+    "question": "A transformer does not work with:",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Direct current",
+    "options": ["Alternating current", "Changing voltage", "Electromagnet"]
+  },
+  {
+    "question": "What is the main function of a transformer?",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Easy",
+    "correct_answer": "Change voltage level",
+    "options": ["Generate electricity", "Convert AC to DC", "Produce magnetic fields"]
+  },
+  {
+    "question": "High tension transmission uses:",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Step-up transformer",
+    "options": ["Step-down transformer", "Motor", "Rectifier"]
+  },
+  {
+    "question": "Transformer cores are laminated to:",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Reduce eddy current loss",
+    "options": ["Increase current", "Reduce voltage", "Heat up faster"]
+  },
+  {
+    "question": "Power losses in transformer are mainly due to:",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Eddy currents, hysteresis, resistance",
+    "options": ["Short circuit", "High flux", "Core shape"]
+  },
+  {
+    "question": "A transformer has 100 turns in primary and 50 turns in secondary. What does it do?",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Step-down voltage",
+    "options": ["Step-up voltage", "No effect", "Reverse current"]
+  },
+  {
+    "question": "For home appliances, which transformer is most used?",
+    "subtopic": "Transformers",
+    "chapter": "Magnetic Effects of Electric Current",
+    "difficulty": "Medium",
+    "correct_answer": "Step-down transformer",
+    "options": ["Step-up transformer", "Isolation transformer", "Autotransformer"]
+  }
+]

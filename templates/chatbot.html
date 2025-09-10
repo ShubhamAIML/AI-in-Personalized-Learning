@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="chat-container">
+    <div class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-robot"></i>
+            </div>
+            <h4>Physics AI Assistant</h4>
+        </div>
+        
+        <div class="user-info">
+            <div class="user-details">
+                <h5>{{ user }}</h5>
+                <p>{{ email }}</p>
+            </div>
+        </div>
+
+        <div class="chat-topics">
+            <h6>Next Question Suggestions</h6>
+            <div class="topic-chips">
+                <button class="topic-chip">What are Newton's Laws?</button>
+                <button class="topic-chip">How does light refract?</button>
+                <button class="topic-chip">Explain electric current</button>
+                <button class="topic-chip">What is magnetic field?</button>
+                <button class="topic-chip">How does a lens work?</button>
+                <button class="topic-chip">Common physics formulas</button>
+            </div>
+        </div>
+
+        <div class="bottom-buttons">
+            <button class="clear-btn">
+                <i class="fas fa-broom"></i> Clear Chat
+            </button>
+        </div>
+    </div>
+    
+    <div class="main-content">
+        <div class="chat-messages" id="chat-messages">
+            <div class="message bot-message welcome-message">
+                <div class="message-content">
+                    <div class="physics-content">
+                        <h2>👋 Hello {{ user }}!</h2>
+                        <p>I'm your Physics AI Assistant. I can help you with:</p>
+                        <ul class="concept-list">
+                            <li><span class="physics-emoji">📚</span> Understanding physics concepts</li>
+                            <li><span class="physics-emoji">✍️</span> Solving physics problems</li>
+                            <li><span class="physics-emoji">📝</span> Explaining formulas and theories</li>
+                            <li><span class="physics-emoji">🔬</span> Real-world physics applications</li>
+                        </ul>
+                        
+                        <div class="definition-block">
+                            <strong>Quick Tips:</strong>
+                            <ul>
+                                <li>Ask about any physics topic</li>
+                                <li>Request step-by-step problem solutions</li>
+                                <li>Get formula explanations</li>
+                                <li>Learn with real-world examples</li>
+                            </ul>
+                        </div>
+                        
+                        <p>What would you like to learn about today? 🚀</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="Ask your physics question here...">
+            <button id="send-btn">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/chatbot.js') }}"></script>
+{% endblock %}

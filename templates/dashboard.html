@@ -1,0 +1,779 @@
+{% extends "base.html" %}
+{% block title %}Dashboard - Class 10 Physics AI Tutor{% endblock %}
+
+{% block content %}
+<div class="container-fluid py-4">
+    <!-- Welcome Header -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="welcome-header p-4 rounded-lg text-white" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <h2 class="fw-bold mb-2">
+                            <i class="fas fa-chart-line me-2"></i>Welcome back, {{ session.name }}! 👋
+                        </h2>
+                        <p class="mb-0 opacity-75">Track your Class 10 Physics learning progress and achievements</p>
+                    </div>
+                    <div class="col-md-4 text-md-end">
+                        <div class="dashboard-stats">
+                            <div class="stat-badge bg-light text-dark px-3 py-2 rounded-pill d-inline-block">
+                                <i class="fas fa-fire text-danger me-1"></i>{{ daily_streak }} day streak
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Stats Cards -->
+    <div class="row g-4 mb-4">
+        <div class="col-md-3">
+            <div class="stat-card card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="stat-icon mb-3">
+                        <i class="fas fa-brain fs-1 text-primary"></i>
+                    </div>
+                    <h3 class="stat-number text-primary mb-1">{{ quiz_performance|length }}</h3>
+                    <p class="stat-label text-muted mb-0">Topics Attempted</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="stat-card card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="stat-icon mb-3">
+                        <i class="fas fa-chart-pie fs-1 text-success"></i>
+                    </div>
+                    <h3 class="stat-number text-success mb-1">
+                        {% if quiz_performance %}
+                            {{ "%.0f"|format(quiz_performance|map(attribute=1)|sum / quiz_performance|length) }}%
+                        {% else %}
+                            0%
+                        {% endif %}
+                    </h3>
+                    <p class="stat-label text-muted mb-0">Overall Average</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="stat-card card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="stat-icon mb-3">
+                        <i class="fas fa-fire fs-1 text-warning"></i>
+                    </div>
+                    <h3 class="stat-number text-warning mb-1">{{ daily_streak }}</h3>
+                    <p class="stat-label text-muted mb-0">Study Streak</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="stat-card card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="stat-icon mb-3">
+                        <i class="fas fa-trophy fs-1 text-info"></i>
+                    </div>
+                    <h3 class="stat-number text-info mb-1">
+                        {% set total_quizzes = quiz_performance|map(attribute=2)|sum %}
+                        {{ total_quizzes if total_quizzes else 0 }}
+                    </h3>
+                    <p class="stat-label text-muted mb-0">Total Quizzes</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <!-- Performance Overview -->
+        <div class="col-lg-8">
+            <div class="card shadow-sm">
+                <div class="card-header bg-white border-bottom">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h5 class="card-title mb-0">
+                            <i class="fas fa-chart-bar text-primary me-2"></i>Physics Performance Overview
+                        </h5>
+                        <div class="header-actions">
+                            <button class="btn btn-sm btn-outline-primary" onclick="refreshPerformance()">
+                                <i class="fas fa-sync-alt me-1"></i>Refresh
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-body p-4">
+                    {% if quiz_performance %}
+                        <div class="table-responsive">
+                            <table class="table table-hover">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Physics Topic</th>
+                                        <th>Average Score</th>
+                                        <th>Attempts</th>
+                                        <th>Performance</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {% for topic, avg_score, quiz_count in quiz_performance %}
+                                    <tr>
+                                        <td>
+                                            <div class="d-flex align-items-center">
+                                                {% if 'Light' in topic %}
+                                                    <i class="fas fa-lightbulb text-warning me-2"></i>
+                                                {% elif 'Electric' in topic %}
+                                                    <i class="fas fa-bolt text-primary me-2"></i>
+                                                {% elif 'Magnetic' in topic %}
+                                                    <i class="fas fa-magnet text-danger me-2"></i>
+                                                {% else %}
+                                                    <i class="fas fa-atom text-info me-2"></i>
+                                                {% endif %}
+                                                <strong>{{ topic if topic else 'General Physics' }}</strong>
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <span class="fw-bold">{{ "%.1f"|format(avg_score) }}%</span>
+                                        </td>
+                                        <td>
+                                            <span class="badge bg-light text-dark">{{ quiz_count }}</span>
+                                        </td>
+                                        <td>
+                                            <div class="progress" style="height: 6px; width: 100px;">
+                                                {% if avg_score >= 80 %}
+                                                    <div class="progress-bar bg-success" style="width: {{ avg_score }}%"></div>
+                                                {% elif avg_score >= 60 %}
+                                                    <div class="progress-bar bg-warning" style="width: {{ avg_score }}%"></div>
+                                                {% else %}
+                                                    <div class="progress-bar bg-danger" style="width: {{ avg_score }}%"></div>
+                                                {% endif %}
+                                            </div>
+                                        </td>
+                                        <td>
+                                            <a href="{{ url_for('quiz') }}" class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-play me-1"></i>Practice
+                                            </a>
+                                        </td>
+                                    </tr>
+                                    {% endfor %}
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Performance Analytics -->
+                        <div class="performance-analytics mt-4 pt-4 border-top">
+                            <div class="row g-4">
+                                <!-- Progress Graph -->
+                                <div class="col-md-8">
+                                    <div class="analytics-card p-3 rounded bg-white shadow-sm">
+                                        <h6 class="text-muted mb-3">
+                                            <i class="fas fa-chart-line me-2"></i>Performance Trend
+                                        </h6>
+                                        <div style="position: relative; height: 300px;">
+                                            <canvas id="progressChart"></canvas>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Topic Distribution -->
+                                <div class="col-md-4">
+                                    <div class="analytics-card p-3 rounded bg-white shadow-sm">
+                                        <h6 class="text-muted mb-3">
+                                            <i class="fas fa-chart-pie me-2"></i>Topic Distribution
+                                        </h6>
+                                        <div style="position: relative; height: 300px;">
+                                            <canvas id="topicChart"></canvas>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Key Insights -->
+                                <div class="col-12">
+                                    <div class="analytics-card p-3 rounded bg-white shadow-sm">
+                                        <h6 class="text-muted mb-3">
+                                            <i class="fas fa-lightbulb me-2"></i>Key Insights
+                                        </h6>
+                                        <div class="row g-3">
+                                            <div class="col-md-4">
+                                                <div class="p-3 rounded" style="background: #f8f9fa;">
+                                                    <h3 class="mb-1 text-success">
+                                                        {{ "%.0f"|format(quiz_performance|map(attribute=1)|sum / quiz_performance|length) }}%
+                                                    </h3>
+                                                    <small class="text-muted">Average Performance</small>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="p-3 rounded" style="background: #f8f9fa;">
+                                                    <h3 class="mb-1 text-primary">
+                                                        {{ quiz_performance|map(attribute=2)|sum }}
+                                                    </h3>
+                                                    <small class="text-muted">Total Quizzes Taken</small>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <div class="p-3 rounded" style="background: #f8f9fa;">
+                                                    <h3 class="mb-1 text-info">
+                                                        {{ quiz_performance|length }}/4
+                                                    </h3>
+                                                    <small class="text-muted">Topics Covered</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    {% else %}
+                        <div class="empty-state text-center py-5">
+                            <i class="fas fa-chart-line fs-1 text-muted mb-3"></i>
+                            <h5 class="text-muted mb-3">No Quiz Data Available</h5>
+                            <p class="text-muted mb-4">Take your first physics quiz to see your performance analytics here</p>
+                            <a href="{{ url_for('quiz') }}" class="btn btn-primary btn-lg">
+                                <i class="fas fa-play me-2"></i>Take Your First Quiz
+                            </a>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        <!-- Focus Areas & Motivation -->
+        <div class="col-lg-4">
+            <!-- Focus Areas Card -->
+            <div class="card shadow-sm mb-4">
+                <div class="card-header bg-white border-bottom">
+                    <h5 class="card-title mb-0">
+                        <i class="fas fa-bullseye text-danger me-2"></i>Focus Areas
+                    </h5>
+                </div>
+                <div class="card-body">
+                    {% if focus_areas %}
+                        <div class="focus-areas">
+                            {% for area in focus_areas %}
+                                <div class="focus-item p-3 mb-3 rounded" 
+                                     data-topic="{{ area.lower() }}"
+                                     style="background-color: #f8f9fa;">
+                                    <div class="d-flex align-items-start">
+                                        <div class="focus-icon me-3">
+                                            {% if 'Light' in area %}
+                                                <i class="fas fa-lightbulb text-warning"></i>
+                                            {% elif 'Electric' in area %}
+                                                <i class="fas fa-bolt text-primary"></i>
+                                            {% elif 'Magnetic' in area %}
+                                                <i class="fas fa-magnet text-danger"></i>
+                                            {% else %}
+                                                <i class="fas fa-atom text-info"></i>
+                                            {% endif %}
+                                        </div>
+                                        <div class="flex-grow-1">
+                                            <h6 class="fw-bold text-primary mb-2">Priority Focus Area</h6>
+                                            <p class="mb-2 focus-text">{{ area }}</p>
+                                            <p class="mb-0 small text-muted fst-italic">
+                                                {% if 'Light' in area %}
+                                                    Focus on understanding reflection, refraction, and image formation concepts.
+                                                {% elif 'Electric' in area %}
+                                                    Practice problems involving circuits, resistance, and potential difference.
+                                                {% elif 'Magnetic' in area %}
+                                                    Review magnetic field principles and electromagnetic induction.
+                                                {% else %}
+                                                    Concentrate on core concepts and numerical problem-solving.
+                                                {% endif %}
+                                            </p>
+                                            <div class="mt-2">
+                                                <a href="{{ url_for('quiz', topic=area) }}" class="btn btn-outline-primary btn-sm">
+                                                    <i class="fas fa-play me-1"></i>Practice Now
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        <div class="text-center py-4">
+                            <i class="fas fa-target fs-2 text-muted mb-2"></i>
+                            <p class="text-muted mb-3">Complete some quizzes to get personalized focus areas</p>
+                            <a href="{{ url_for('quiz') }}" class="btn btn-outline-primary btn-sm">
+                                Start Learning
+                            </a>
+                        </div>
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- Daily Motivation Card -->
+            <div class="card shadow-sm">
+                <div class="card-header bg-white border-bottom">
+                    <h5 class="card-title mb-0">
+                        <i class="fas fa-heart text-danger me-2"></i>Daily Motivation
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div id="motivationContent" class="text-center py-3">
+                        <div class="spinner-border text-primary mb-3" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <p class="text-muted">Loading your daily motivation...</p>
+                    </div>
+                    <div class="text-center mt-3">
+                        <button class="btn btn-outline-primary btn-sm" onclick="getNewMotivation()">
+                            <i class="fas fa-refresh me-1"></i>New Quote
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="card shadow-sm">
+                <div class="card-header bg-white border-bottom">
+                    <h5 class="card-title mb-0">
+                        <i class="fas fa-rocket text-primary me-2"></i>Quick Actions
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="row g-3">
+                        <div class="col-md-3">
+                            <a href="{{ url_for('quiz') }}" class="action-card text-decoration-none">
+                                <div class="card h-100 border-0 bg-light">
+                                    <div class="card-body text-center p-4">
+                                        <i class="fas fa-brain fs-1 text-primary mb-3"></i>
+                                        <h6 class="fw-bold text-dark mb-2">Take Quiz</h6>
+                                        <p class="text-muted small mb-0">Test your physics knowledge</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-md-3">
+                            <a href="{{ url_for('study_plan') }}" class="action-card text-decoration-none">
+                                <div class="card h-100 border-0 bg-light">
+                                    <div class="card-body text-center p-4">
+                                        <i class="fas fa-calendar-alt fs-1 text-success mb-3"></i>
+                                        <h6 class="fw-bold text-dark mb-2">Study Plan</h6>
+                                        <p class="text-muted small mb-0">Get personalized schedule</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-md-3">
+                            <a href="{{ url_for('chatbot') }}" class="action-card text-decoration-none">
+                                <div class="card h-100 border-0 bg-light">
+                                    <div class="card-body text-center p-4">
+                                        <i class="fas fa-robot fs-1 text-info mb-3"></i>
+                                        <h6 class="fw-bold text-dark mb-2">Ask Doubts</h6>
+                                        <p class="text-muted small mb-0">Get instant help</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+
+                        <div class="col-md-3">
+                            <div class="action-card" style="cursor: pointer;" onclick="markStudySession()">
+                                <div class="card h-100 border-0 bg-light">
+                                    <div class="card-body text-center p-4">
+                                        <i class="fas fa-check-circle fs-1 text-warning mb-3"></i>
+                                        <h6 class="fw-bold text-dark mb-2">Mark Study</h6>
+                                        <p class="text-muted small mb-0">Log today's session</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+/* Analytics Cards Styles */
+.analytics-card {
+    height: 400px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.analytics-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Performance Breakdown Styles */
+.breakdown-card {
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.breakdown-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.topic-item {
+    padding: 12px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.topic-item:hover {
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.achievement-badge {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.achievement-badge:hover {
+    transform: scale(1.05);
+}
+
+/* Focus Area Styles */
+.focus-item {
+    border-left: 4px solid;
+    transition: all 0.3s ease;
+}
+
+.focus-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.focus-item.light-topic { border-color: #ffc107; }
+.focus-item.electric-topic { border-color: #007bff; }
+.focus-item.magnetic-topic { border-color: #dc3545; }
+
+.focus-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Stat Card Styles */
+.stat-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15) !important;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.focus-item {
+    transition: background-color 0.2s ease;
+    border-left: 4px solid #007bff;
+}
+
+.focus-item:hover {
+    background-color: #e3f2fd !important;
+}
+
+.action-card .card {
+    transition: all 0.2s ease;
+}
+
+.action-card:hover .card {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.welcome-header {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px
+}
+
+.welcome-header::before {
+    content: '⚛️ 💡 ⚡ 🧲 📚';
+    position: absolute;
+    top: 50%;
+    right: -50px;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    opacity: 0.1;
+    animation: float 8s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(-50%) rotate(0deg); }
+    50% { transform: translateY(-50%) rotate(5deg); }
+}
+
+.empty-state {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 15px;
+}
+
+.stat-badge {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .welcome-header {
+        text-align: center;
+        border-radius: 6px;
+    }
+    
+    .dashboard-stats {
+        margin-top: 1rem;
+    }
+}
+</style>
+{% endblock %}
+
+{% block scripts %}
+<script>
+// Pass quiz performance data to charts
+window.quizPerformanceData = [
+    {% for topic, avg_score, quiz_count in quiz_performance %}
+    {
+        topic: "{{ topic }}",
+        score: {{ avg_score }},
+        attempts: {{ quiz_count }}
+    }{% if not loop.last %},{% endif %}
+    {% endfor %}
+];
+
+document.addEventListener('DOMContentLoaded', function() {
+    // Initialize performance analytics if we have data
+    if (window.quizPerformanceData && window.quizPerformanceData.length > 0) {
+        initializeCharts();
+    }
+
+    loadMotivation();
+    
+    // Call initial load
+    getNewMotivation();
+});
+
+function initializeCharts() {
+    // Initialize Progress Chart
+    const progressCtx = document.getElementById('progressChart');
+    if (progressCtx) {
+        new Chart(progressCtx, {
+            type: 'line',
+            data: {
+                labels: window.quizPerformanceData.map(item => item.topic),
+                datasets: [{
+                    label: 'Performance Score',
+                    data: window.quizPerformanceData.map(item => item.score),
+                    borderColor: '#007bff',
+                    backgroundColor: 'rgba(0, 123, 255, 0.1)',
+                    borderWidth: 2,
+                    fill: true,
+                    tension: 0.4,
+                    pointBackgroundColor: '#007bff',
+                    pointBorderColor: '#fff',
+                    pointBorderWidth: 2,
+                    pointRadius: 5,
+                    pointHoverRadius: 7
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: true,
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        mode: 'index',
+                        intersect: false,
+                        backgroundColor: 'rgba(0,0,0,0.8)',
+                        bodyColor: '#fff',
+                        titleFont: {
+                            size: 14,
+                            weight: 'bold'
+                        },
+                        bodyFont: {
+                            size: 13
+                        },
+                        padding: 12,
+                        displayColors: false,
+                        callbacks: {
+                            label: function(context) {
+                                return `Score: ${context.raw}%`;
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100,
+                        grid: {
+                            color: 'rgba(0,0,0,0.05)',
+                            drawBorder: false
+                        },
+                        ticks: {
+                            callback: value => value + '%'
+                        }
+                    },
+                    x: {
+                        grid: {
+                            display: false
+                        }
+                    }
+                }
+            }
+        });
+    }
+
+    // Initialize Topic Distribution Chart
+    const topicCtx = document.getElementById('topicChart');
+    if (topicCtx) {
+        new Chart(topicCtx, {
+            type: 'doughnut',
+            data: {
+                labels: window.quizPerformanceData.map(item => item.topic),
+                datasets: [{
+                    data: window.quizPerformanceData.map(item => item.attempts),
+                    backgroundColor: window.quizPerformanceData.map(item => {
+                        if (item.topic.includes('Light')) return '#ffc107';
+                        if (item.topic.includes('Electric')) return '#007bff';
+                        if (item.topic.includes('Magnetic')) return '#dc3545';
+                        return '#17a2b8';
+                    }),
+                    borderColor: 'white',
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '70%',
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            padding: 20,
+                            boxWidth: 12,
+                            font: {
+                                size: 11
+                            }
+                        }
+                    },
+                    tooltip: {
+                        backgroundColor: 'rgba(0,0,0,0.8)',
+                        bodyColor: '#fff',
+                        titleFont: {
+                            size: 14,
+                            weight: 'bold'
+                        },
+                        bodyFont: {
+                            size: 13
+                        },
+                        padding: 12,
+                        displayColors: false,
+                        callbacks: {
+                            label: function(context) {
+                                return `${context.label}: ${context.raw} attempts`;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    }
+}
+
+async function loadMotivation() {
+    try {
+        const response = await fetch('/get_motivation');
+        const data = await response.json();
+        
+        document.getElementById('motivationContent').innerHTML = `
+            <div class="motivation-text">
+                <p class="mb-0">${data.motivation}</p>
+            </div>
+        `;
+    } catch (error) {
+        console.error('Error loading motivation:', error);
+        document.getElementById('motivationContent').innerHTML = `
+            <div class="motivation-text">
+                <p class="mb-0">🌟 Keep learning and exploring physics! Every question you answer brings you closer to mastery! 💪</p>
+            </div>
+        `;
+    }
+}
+
+async function getNewMotivation() {
+    document.getElementById('motivationContent').innerHTML = `
+        <div class="spinner-border text-primary mb-3" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+        <p class="text-muted">Loading new motivation...</p>
+    `;
+    
+    await loadMotivation();
+}
+
+async function markStudySession() {
+    try {
+        const response = await fetch('/mark_study_session', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ chapter: 'General Physics', time_spent: 30 })
+        });
+        
+        const result = await response.json();
+        
+        if (result.success) {
+            showAlert('✅ Study session logged successfully! Keep up the great work!', 'success');
+            // Update streak display if needed
+            setTimeout(() => location.reload(), 1500);
+        } else {
+            throw new Error(result.error || 'Failed to log session');
+        }
+    } catch (error) {
+        console.error('Error marking study session:', error);
+        showAlert('❌ Failed to log study session. Please try again.', 'danger');
+    }
+}
+
+function refreshPerformance() {
+    location.reload();
+}
+
+function showAlert(message, type) {
+    const alertDiv = document.createElement('div');
+    alertDiv.className = `alert alert-${type} alert-dismissible fade show`;
+    alertDiv.innerHTML = `
+        ${message}
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    `;
+    
+    document.querySelector('.container-fluid').insertBefore(
+        alertDiv, 
+        document.querySelector('.container-fluid').firstChild
+    );
+    
+    setTimeout(() => {
+        if (alertDiv.parentNode) {
+            alertDiv.remove();
+        }
+    }, 4000);
+}
+</script>
+{% endblock %}

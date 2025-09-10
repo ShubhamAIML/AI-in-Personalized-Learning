@@ -1,0 +1,241 @@
+{% extends "base.html" %}
+{% block title %}Start Physics Quiz - Class 10 Physics AI Tutor{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <!-- Quiz Setup Card -->
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white py-3">
+                    <h3 class="mb-0 text-center">
+                        <i class="fas fa-atom me-2"></i>Start New Quiz
+                    </h3>
+                </div>
+                <div class="card-body p-4">
+                    <form id="quizSetupForm" action="{{ url_for('start_quiz') }}" method="POST">
+                        <!-- Chapter Selection -->
+                        <div class="mb-4">
+                            <label class="form-label h5">
+                                <i class="fas fa-book text-primary me-2"></i>Select Chapter
+                            </label>
+                            <select name="chapter" class="form-select form-select-lg" required>
+                                <option value="">-- Choose a Chapter --</option>
+                                <option value="Light - Reflection and Refraction">
+                                    💡 Light - Reflection and Refraction
+                                </option>
+                                <option value="The Human Eye and the Colourful World">
+                                    👁️ The Human Eye and the Colourful World
+                                </option>
+                                <option value="Electricity">
+                                    ⚡ Electricity
+                                </option>
+                                <option value="Magnetic Effects of Electric Current">
+                                    🧲 Magnetic Effects of Electric Current
+                                </option>
+                                <option value="mixed">
+                                    🔀 Mixed Topics
+                                </option>
+                            </select>
+                        </div>
+
+                        <!-- Quiz Level -->
+                        <div class="mb-4">
+                            <label class="form-label h5">
+                                <i class="fas fa-layer-group text-primary me-2"></i>Select Difficulty Level
+                            </label>
+                            <div class="row g-3">
+                                <div class="col-md-4">
+                                    <div class="card h-100">
+                                        <label class="card-body text-center p-3 difficulty-option">
+                                            <input type="radio" name="level" value="easy" class="form-check-input visually-hidden">
+                                            <div class="difficulty-content">
+                                                <i class="fas fa-star text-warning mb-2" style="font-size: 24px;"></i>
+                                                <h6 class="mb-0">Easy</h6>
+                                                <small class="text-muted">Basic Concepts</small>
+                                            </div>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100">
+                                        <label class="card-body text-center p-3 difficulty-option">
+                                            <input type="radio" name="level" value="medium" class="form-check-input visually-hidden" checked>
+                                            <div class="difficulty-content">
+                                                <i class="fas fa-star text-warning mb-2" style="font-size: 24px;"></i>
+                                                <i class="fas fa-star text-warning mb-2" style="font-size: 24px;"></i>
+                                                <h6 class="mb-0">Medium</h6>
+                                                <small class="text-muted">Standard Level</small>
+                                            </div>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card h-100">
+                                        <label class="card-body text-center p-3 difficulty-option">
+                                            <input type="radio" name="level" value="hard" class="form-check-input visually-hidden">
+                                            <div class="difficulty-content">
+                                                <i class="fas fa-star text-warning mb-2" style="font-size: 24px;"></i>
+                                                <i class="fas fa-star text-warning mb-2" style="font-size: 24px;"></i>
+                                                <i class="fas fa-star text-warning mb-2" style="font-size: 24px;"></i>
+                                                <h6 class="mb-0">Hard</h6>
+                                                <small class="text-muted">Advanced Level</small>
+                                            </div>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Number of Questions -->
+                        <div class="mb-4">
+                            <label class="form-label h5">
+                                <i class="fas fa-question-circle text-primary me-2"></i>Number of Questions
+                            </label>
+                            <div class="btn-group w-100" role="group">
+                                <input type="radio" class="btn-check" name="num_questions" value="5" id="q5">
+                                <label class="btn btn-outline-primary" for="q5">
+                                    5<br><small>Quick</small>
+                                </label>
+                                
+                                <input type="radio" class="btn-check" name="num_questions" value="10" id="q10" checked>
+                                <label class="btn btn-outline-primary" for="q10">
+                                    10<br><small>Standard</small>
+                                </label>
+                                
+                                <input type="radio" class="btn-check" name="num_questions" value="15" id="q15">
+                                <label class="btn btn-outline-primary" for="q15">
+                                    15<br><small>Extended</small>
+                                </label>
+                                
+                                <input type="radio" class="btn-check" name="num_questions" value="20" id="q20">
+                                <label class="btn btn-outline-primary" for="q20">
+                                    20<br><small>Challenge</small>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Start Button -->
+                        <div class="text-center mt-5">
+                            <button type="submit" class="btn btn-primary btn-lg px-5" id="startQuizBtn">
+                                <i class="fas fa-play me-2"></i>Start Quiz
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Loading Overlay -->
+<div class="loading-overlay" style="display: none;">
+    <div class="loading-content">
+        <div class="atom-animation">
+            <div class="electron"></div>
+            <div class="electron"></div>
+            <div class="electron"></div>
+        </div>
+        <h3 class="mt-4 text-white">Generating Your Quiz</h3>
+        <p class="text-light mb-0">Preparing physics questions just for you...</p>
+    </div>
+</div>
+
+<style>
+/* ... existing styles ... */
+
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.loading-content {
+    text-align: center;
+    padding: 2rem;
+}
+
+.atom-animation {
+    width: 100px;
+    height: 100px;
+    position: relative;
+    margin: 0 auto;
+}
+
+.electron {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 2px solid #007bff;
+    animation: rotate 3s linear infinite;
+}
+
+.electron:nth-child(2) {
+    animation-delay: -1s;
+    transform: rotate(60deg);
+}
+
+.electron:nth-child(3) {
+    animation-delay: -2s;
+    transform: rotate(-60deg);
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+</style>
+
+<script>
+document.getElementById('quizSetupForm').addEventListener('submit', function(e) {
+    document.querySelector('.loading-overlay').style.display = 'flex';
+});
+</script>
+
+<style>
+.difficulty-option {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.difficulty-option:hover {
+    background-color: #f8f9fa;
+}
+
+.form-check-input:checked + .difficulty-content {
+    color: var(--bs-primary);
+}
+
+.form-check-input:checked + .difficulty-content i {
+    color: var(--bs-primary) !important;
+}
+
+.card:has(.form-check-input:checked) {
+    border-color: var(--bs-primary);
+    background-color: #f8f9fa;
+}
+
+.btn-check:checked + .btn-outline-primary {
+    background-color: var(--bs-primary);
+    color: white;
+}
+
+.btn-outline-primary {
+    padding: 1rem 0.5rem;
+    white-space: normal;
+}
+</style>
+
+{% endblock %}
